@@ -4,8 +4,12 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.view.View;
 
+import androidx.annotation.NonNull;
 import androidx.databinding.BaseObservable;
 import androidx.databinding.Bindable;
+import androidx.room.ColumnInfo;
+import androidx.room.Entity;
+import androidx.room.PrimaryKey;
 
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -25,6 +29,7 @@ import java.util.function.IntFunction;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
+@Entity
 public class SortFilterStatus extends BaseObservable implements Named, Parcelable, JSONifiable {
 
     // Keys for loading/saving
@@ -69,28 +74,33 @@ public class SortFilterStatus extends BaseObservable implements Named, Parcelabl
     private static final int MATERIAL_INDEX = 2;
     private static final int ROYALTY_INDEX = 3;
 
-    private String name = null;
+    // A key to serve as the primary index
+    @PrimaryKey(autoGenerate = true)
+    @ColumnInfo(name = "id") private final long id;
 
-    private SortField firstSortField = SortField.NAME;
-    private SortField secondSortField = SortField.NAME;
-    private boolean firstSortReverse = false;
-    private boolean secondSortReverse = false;
+    @NonNull
+    @ColumnInfo(name = "name") String name;
 
-    private StatusFilterField statusFilterField = StatusFilterField.ALL;
+    @ColumnInfo(name = "first_sort_field") private SortField firstSortField = SortField.NAME;
+    @ColumnInfo(name = "second_sort_field") private SortField secondSortField = SortField.NAME;
+    @ColumnInfo(name = "first_sort_reverse", defaultValue = "0") private boolean firstSortReverse;
+    @ColumnInfo(name = "second_sort_reverse", defaultValue = "0") private boolean secondSortReverse;
 
-    private int minSpellLevel = Spellbook.MIN_SPELL_LEVEL;
-    private int maxSpellLevel = Spellbook.MAX_SPELL_LEVEL;
+    @ColumnInfo(name = "status_filter_field") private StatusFilterField statusFilterField;
 
-    private boolean applyFiltersToLists = false;
-    private boolean applyFiltersToSearch = false;
-    private boolean useTashasExpandedLists = false;
-    private boolean hideDuplicateSpells = true;
-    private boolean prefer2024Duplicates = true;
+    @ColumnInfo(name = "min_level", defaultValue = "0") private int minSpellLevel;
+    @ColumnInfo(name = "max_level", defaultValue = "9") private int maxSpellLevel = Spellbook.MAX_SPELL_LEVEL;
 
-    private boolean yesRitual = true;
-    private boolean noRitual = true;
-    private boolean yesConcentration = true;
-    private boolean noConcentration = true;
+    @ColumnInfo(name = "apply_filters_to_lists", defaultValue = "0") private boolean applyFiltersToLists;
+    @ColumnInfo(name = "apply_filters_to_search", defaultValue = "0") private boolean applyFiltersToSearch;
+    @ColumnInfo(name = "use_tashas_expanded_lists", defaultValue = "0") private boolean useTashasExpandedLists;
+    @ColumnInfo(name = "hide_duplicate_spells", defaultValue = "1") private boolean hideDuplicateSpells;
+    @ColumnInfo(name = "prefer_2024_duplicates", defaultValue = "1") private boolean prefer2024Duplicates;
+
+    @ColumnInfo(name = "yes_ritual_filter", defaultValue = "1") private boolean yesRitual;
+    @ColumnInfo(name = "no_ritual", defaultValue = "1") private boolean noRitual;
+    @ColumnInfo(name = "yes_concentration", defaultValue = "1") private boolean yesConcentration;
+    @ColumnInfo(name = "no_concentration", defaultValue = "1") private boolean noConcentration;
 
     private boolean[] yesComponents = new boolean[]{true, true, true, true};
     private boolean[] noComponents = new boolean[]{true, true, true, true};
