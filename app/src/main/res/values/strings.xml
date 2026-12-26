@@ -374,6 +374,21 @@
     <string name="warlock">Warlock</string>
     <string name="wizard">Wizard</string>
 
+    <!-- WoW classes -->
+    <string name="death_knight">Death Knight</string>
+    <string name="demon_hunter">Demon Hunter</string>
+    <string name="druid_wow">Druid (WoW)</string>
+    <string name="evoker">Evoker</string>
+    <string name="hunter">Hunter</string>
+    <string name="mage">Mage</string>
+    <string name="monk">Monk</string>
+    <string name="paladin_wow">Paladin (WoW)</string>
+    <string name="priest">Priest</string>
+    <string name="rogue_wow">Rogue (WoW)</string>
+    <string name="shaman">Shaman</string>
+    <string name="warlock_wow">Warlock (WoW)</string>
+    <string name="warrior">Warrior</string>
+
     <!-- Type names -->
     <string name="special">Special</string>
 
@@ -428,6 +443,7 @@
     <string name="frhof_name">Forgotten Realms: Heroes of Faerûn</string>
     <string name="efa_name">Eberron: Forge of the Artificer</string>
     <string name="au_name">Arcana Unleashed</string>
+    <string name="wow_name">World of Warcraft</string>
 
     <!-- Sourcebook codes -->
     <string name="phb_code">PHB14</string>
@@ -449,6 +465,7 @@
     <string name="frhof_code">FRHF</string>
     <string name="efa_code">EFA</string>
     <string name="au_code">AU</string>
+    <string name="wow_code">WOW</string>
 
     <!-- Sort field names (that weren't already used elsewhere) -->
     <string name="name">Name</string>

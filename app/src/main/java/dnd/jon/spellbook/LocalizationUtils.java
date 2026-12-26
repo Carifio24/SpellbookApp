@@ -87,6 +87,7 @@ public class LocalizationUtils {
     }
 
     static CasterClass[] supportedClasses() { return CasterClass.values(); }
+    static CasterClass[] supportedCoreClasses() { return CasterClass.coreClasses(); }
     static Source[] supportedSources() { return Source.values(); }
     static Source[] supportedCoreSourcebooks() { return Source.coreSourcebooks(); }
     static Source[] supportedNonCoreSourcebooks() { return Source.nonCoreSourcebooks(); }
@@ -94,8 +95,8 @@ public class LocalizationUtils {
     private static <E extends Enum<E>> int[] supportedIDs(E[] items, Map<E,Integer> map) {
         return Arrays.stream(items).mapToInt(map::get).toArray();
     }
-    static int[] supportedTableLayoutIDs() { return supportedIDs(supportedClasses(), tableLayoutIDs); }
-    static int[] supportedSpellcastingInfoIDs() { return supportedIDs(supportedClasses(), spellcastingInfoIDs); }
+    static int[] supportedTableLayoutIDs() { return supportedIDs(supportedCoreClasses(), tableLayoutIDs); }
+    static int[] supportedSpellcastingInfoIDs() { return supportedIDs(supportedCoreClasses(), spellcastingInfoIDs); }
 
     // BCP language codes are in BCP 47 format
     // https://appmakers.dev/bcp-47-language-codes-list/

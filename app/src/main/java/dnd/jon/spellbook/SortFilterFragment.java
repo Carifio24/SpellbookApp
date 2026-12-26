@@ -626,7 +626,7 @@ public class SortFilterFragment extends SpellbookFragment<SortFilterLayoutBindin
 
     private void populateFilterBindings() {
         populateSourceFilters();
-        classToBindingsMap.put(CasterClass.class, populateFilters(CasterClass.class, LocalizationUtils.supportedClasses()));
+        classToBindingsMap.put(CasterClass.class, populateFilters(CasterClass.class, LocalizationUtils.supportedClasses(), LocalizationUtils.supportedCoreClasses()));
         classToBindingsMap.put(School.class, populateFilters(School.class));
         classToBindingsMap.put(CastingTime.CastingTimeType.class, populateFilters(CastingTime.CastingTimeType.class));
         classToBindingsMap.put(Duration.DurationType.class, populateFilters(Duration.DurationType.class));
