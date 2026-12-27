@@ -1064,4 +1064,355 @@
         your previous spellbook in a mishap.
     </string>
 
+    <string name="death_knight_spellcasting_info">
+        You have learned to cast spells through prayer and meditation.
+        See chapter 7 for the rules on spellcasting. The information
+        below details how you use those rules with Paladin spells,
+        which appear in the Paladin spell list later in the class\'s
+        description.
+        \n<b>Spell Slots.</b> The Paladin Features table shows how many
+        spell slots you have to cast your level 1+ spells. You regain all
+        expended slots when you finish a Long Rest.
+        \n<b> Prepared Spells of Level 1+.</b> You prepare the list of
+        level 1+ spells that are available for you to cast with this feature.
+        To start, choose two level 1 Paladin spells. Heroism and Searing
+        Smite are recommended.
+        \nThe number of spells on your list increases as you gain Paladin
+        levels, as shown in the Prepared Spells column of the Paladin
+        Features table. Whenever that number increases, choose additional
+        Paladin spells until the number of spells on your list matches
+        the number in the Paladin Features table. The chosen spells
+        must be of a level for which you have spell slots. For example,
+        if you\'re a level 5 Paladin, your list of prepared spells can
+        include six Paladin spells of level 1 or 2 in any combination.
+        \nIf another Paladin feature gives you spells that you always
+        have prepared, those spells don\'t count against the number of
+        spells you can prepare with this feature, but those spells
+        otherwise count as Paladin spells for you.
+        \n<b>Changing Your Prepared Spells.</b> Whenever you finish a
+        Long Rest, you can replace one spell on your list with another
+        Paladin spell for which you have spell slots.
+        \n<b>Spellcasting Ability.</b> Charisma is your spellcasting
+        ability for your Paladin spells.
+        \n<b>Spellcasting Focus.</b> You can use a Holy Symbol as a
+        Spellcasting Focus for your Paladin spells.
+    </string>
+
+    <string name="demon_hunter_spellcasting_info">
+        You have learned to channel the magical essence of nature
+        to cast spells. See chapter 7 for the rules on spellcasting.
+        The information below details how you use those rules with
+        Ranger spells, which appear in the Ranger spell list later in
+        the class\'s description.
+        \n<b>Spell Slots.</b> The Ranger Features table shows how
+        many spell slots you have to cast your level 1+ spells. You
+        regain all expended slots when you finish a Long Rest.
+        \n<b>Prepared Spells of Level 1+.</b> You prepare the list
+        of level 1+ spells that are available for you to cast with
+        this feature. To start, choose two level 1 Ranger spells.
+        Cure Wounds and Ensnaring Strike are recommended.
+        \nThe number of spells on your list increases as you gain
+        Ranger levels, as shown in the Prepared Spells column of the
+        Ranger Features table. Whenever that number increases, choose
+        additional Ranger spells until the number of spells on your list
+        matches the number in the Ranger Features table. The chosen
+        spells must be of a level for which you have spell slots. For
+        example, if you\'re a level 5 Ranger, your list of prepared spells
+        can include six Ranger spells of level 1 or 2 in any combination.
+        \nIf another Ranger feature gives you spells that you always
+        have prepared, those spells don\'t count against the number of
+        spells you can prepare with this feature, but those spells
+        otherwise count as Ranger spells for you.
+        \n<b>Changing Your Prepared Spells.</b> Whenever you finish
+        a Long Rest, you can replace one spell on your list with another
+        Ranger spell for which you have spell slots.
+        \n<b>Spellcasting Ability.</b> Wisdom is your spellcasting ability
+        for your Ranger spells.
+        \n<b>Spellcasting Focus.</b> You can use an Arcane Focus (not a
+        Druidic Focus) as a Spellcasting Focus for your Ranger spells.
+    </string>
+
+    <string name="druid_wow_spellcasting_info">
+        You have learned to cast spells through studying the mystical forces
+        of nature. See chapter 7 for the rules on spellcasting. The
+        information below details how you use those rules with Druid spells,
+        which appear on the Druid spell list later in the class's description.
+        \n<b>Cantrips.</b> You know two cantrips of your choice from the
+        Druid spell list. Druidcraft and Produce Flame are recommended.
+        \nWhenever you gain a Druid level, you can replace one of your cantrips
+        with another cantrip of your choice from the Druid spell list.
+        \nWhen you reach Druid levels 4 and 10, you learn another cantrip of your
+        choice from the Druid spell list, as shown in the Cantrips column of the Druid
+        Features table.
+        \n<b>Spell Slots.</b> The Druid Features table shows how many spell slots you
+        have to cast your level 1+ spells. You regain all expended slots when you
+        finish a Long Rest.
+        \n<b>Prepared Spells of Level 1+.</b> You prepare the list of level 1+ spells
+        that are available for you to cast with this feature. To start, choose four level 1
+        spells from the Druid spell list. Animal Friendship, Cure Wounds, Faerie Fire,
+        and Thunderwave are recommended.
+        \nThe number of spells on your list increases as you gain Druid levels, as shown
+        in the Prepared Spells column of the Druid Features table. Whenever that number
+        increases, choose additional spells from the Druid spell list until the number of
+        spells on your list matches the number on the table. The chosen spells must be of
+        a level for which you have spell slots. For example, if you're a level 3 Druid,
+        your list of prepared spells can include six spells of levels 1 and 2 in
+        any combination.
+        \nIf another Druid feature gives you spells that you always have prepared,
+        those spells don't count against the number of spells you can prepare with this
+        feature, but those spells otherwise count as Druid spells for you.
+        \n<b>Changing Your Prepared Spells.</b> Whenever you finish a Long Rest,
+        you can change your list of prepared spells, replacing any of the spells
+        with other Druid spells for which you have spell slots.
+        \n<b>Spellcasting Ability.</b> Wisdom is your spellcasting ability
+        for your Druid spells.
+        \n<b>Spellcasting Focus.</b> You can use a Druidic Focus as a Spellcasting
+        Focus for your Druid spells.
+    </string>
+
+    <string name="evoker_spellcasting_info">
+       Drawing from your innate magic, you can cast spells. See chapter 7 for the rules
+        on spellcasting. The information below details how you use those rules with Sorcerer
+        spells, which appear in the Sorcerer spell list later in the class\'s description.
+        \n<b>Cantrips.</b> You know four Sorcerer cantrips of your choice. Light,
+        Prestidigitation, Shocking Grasp, and Sorcerous Burst are recommended. Whenever
+        you gain a Sorcerer level, you can replace one of your cantrips from this feature
+        with another Sorcerer cantrip of your choice.
+        \n\nWhen you reach Sorcerer levels 4 and 10, you learn another Sorcerer cantrip of
+        your choice, as shown in the Cantrips column of the Sorcerer Features table.
+        \n\n<b>Spell Slots.</b> The Sorcerer Features table shows how many spell slots you have
+        to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.
+        \n\n<b>Prepared Spells of Level 1+.</b> You prepare the list of level 1+ spells that
+        are available for you to cast with this feature. To start, choose two level 1 Sorcerer
+        spells. Burning Hands and Detect Magic are recommended.
+        \n\nThe number of spells on your list increases as you gain Sorcerer levels, as shown
+        in the Prepared Spells column of the Sorcerer Features table. Whenever that number
+        increases, choose additional Sorcerer spells until the number of spells on your
+        list matches the number in the Sorcerer Features table. The chosen spells must
+        be of a level for which you have spell slots. For example, if you're a level 3
+        Sorcerer, your list of prepared spells can include six Sorcerer spells of level
+        1 or 2 in any combination.
+        \nIf another Sorcerer feature gives you spells that you always have prepared,
+        those spells don't count against the number of spells you can prepare with this
+        feature, but those spells otherwise count as Sorcerer spells for you.
+        \n<b>Changing Your Prepared Spells.</b> Whenever you gain a Sorcerer level,
+        you can replace one spell on your list with another Sorcerer spell for which
+        you have spell slots.
+        \n<b>Spellcasting Ability.</b> Charisma is your spellcasting ability for
+        your Sorcerer spells.
+        \n<b>Spellcasting Focus.</b>You can use an Arcane Focus as a Spellcasting Focus
+        for your Sorcerer spells.
+    </string>
+
+    <string name="hunter_spellcasting_info">
+        You have learned to channel the magical essence of nature to cast spells. See
+        chapter 7 for the rules on spellcasting. The information below details how you
+        use those rules with Ranger spells, which appear in the Ranger spell list later
+        in the class\'s description.
+        \n<b>Spell Slots.</b> The Ranger Features table shows how many spell slots
+        you have to cast your level 1+ spells. You regain all expended slots when you
+        finish a Long Rest.
+        \n<b>Prepared Spells of Level 1+.</b> You prepare the list of level 1+ spells
+        that are available for you to cast with this feature. To start, choose two
+        level 1 Ranger spells. Cure Wounds and Ensnaring Strike are recommended.
+        \nThe number of spells on your list increases as you gain Ranger levels, as
+        shown in the Prepared Spells column of the Ranger Features table. Whenever that
+        number increases, choose additional Ranger spells until the number of spells
+        on your list matches the number in the Ranger Features table. The chosen spells
+        must be of a level for which you have spell slots. For example, if you\'re a
+        level 5 Ranger, your list of prepared spells can include six Ranger spells
+        of level 1 or 2 in any combination.
+        \nIf another Ranger feature gives you spells that you always have prepared,
+        those spells don\'t count against the number of spells you can prepare with this
+        feature, but those spells otherwise count as Ranger spells for you.
+        \n<b>Changing Your Prepared Spells.</b> Whenever you finish a Long Rest, you can
+        replace one spell on your list with another Ranger spell for which you have spell slots.
+        \n<b>Spellcasting Ability.</b> Wisdom is your spellcasting ability for your Ranger spells.
+        \n<b>Spellcasting Focus.</b> You can use a Druidic Focus as a Spellcasting Focus
+        for your Ranger spells.
+    </string>
+
+    <string name="mage_spellcasting_info">
+        As a student of arcane magic, you have learned to cast spells. See chapter 7
+        for the rules on spellcasting. The information below details how you use
+        those rules with Wizard spells, which appear in the Wizard spell list later
+        in the class\'s description.
+        \n<b>Cantrips.</b> You know three Wizard cantrips of your choice. Light,
+        Mage Hand, and Ray of Frost are recommended. Whenever you finish a Long Rest,
+        you can replace one of your cantrips from this feature with another Wizard
+        cantrip of your choice.
+        \nWhen you reach Wizard levels 4 and 10, you learn another Wizard cantrip
+        of your choice, as shown in the Cantrips column of the Wizard Features table.
+        \n<b>Spellbook.</b> Your wizardly apprenticeship culminated in the creation
+        of a unique book: your spellbook. It is a Tiny object that weighs 3 pounds,
+        contains 100 pages, and can be read only by you or someone casting Identify.
+        You determine the book\'s appearance and materials, such as a gilt-edged tome
+        or a collection of vellum bound with twine.
+        \nThe book contains the level 1+ spells you know. It starts with six level 1
+        Wizard spells of your choice. Detect Magic, Feather Fall, Mage Armor,
+        Magic Missile, Sleep, and Thunderwave are recommended.
+        \nWhenever you gain a Wizard level after 1, add two Wizard spells of your
+        choice to your spellbook. Each of these spells must be of a level for which
+        you have spell slots, as shown in the Wizard Features table. The spells
+        are the culmination of arcane research you do regularly.
+        \n<b>Spell Slots.</b> The Wizard Features table shows how many spell slots
+        you have to cast your level 1+ spells. You regain all expended slots when
+        you finish a Long Rest.
+        \n<b>Prepared Spells of Level 1+.</b> You prepare the list of level 1+
+        spells that are available for you to cast with this feature. To do so,
+        choose four spells from your spellbook. The chosen spells must be of a
+        level for which you have spell slots.
+        \nThe number of spells on your list increases as you gain Wizard levels,
+        as shown in the Prepared Spells column of the Wizard Features table.
+        Whenever that number increases, choose additional Wizard spells until
+        the number of spells on your list matches the number in the table. The
+        chosen spells must be of a level for which you have spell slots.
+        For example, if you're a level 3 Wizard, your list of prepared spells
+        can include six spells of levels 1 and 2 in any combination,
+        chosen from your spellbook.
+        \nIf another Wizard feature gives you spells that you always have prepared,
+        those spells don\'t count against the number of spells you can prepare with
+        this feature, but those spells otherwise count as Wizard spells for you.
+        \n<b>Changing Your Prepared Spells.</b> Whenever you finish a Long Rest,
+        you can change your list of prepared spells, replacing any of the spells
+        there with spells from your spellbook.
+        \n<b>Spellcasting Ability.</b> Intelligence is your spellcasting ability
+        for your Wizard spells.
+        \n<b>Spellcasting Focus.</b> You can use an Arcane Focus or your spellbook
+        as a Spellcasting Focus for your Wizard spells.
+        \n\n<b>EXPANDING AND REPLACING A SPELLBOOK</b>
+        \nThe spells you add to your spellbook as you gain levels reflect your
+        ongoing magical research, but you might find other spells during your adventures
+        that you can add to the book. You could discover a Wizard spell on a Spell Scroll,
+        for example, and then copy it into your spellbook.
+        \n<b>Copying a Spell into the Book.</b> When you find a level 1+ Wizard spell,
+        you can copy it into your spellbook if it's of a level you can prepare and
+        if you have time to copy it. For each level of the spell, the transcription
+        takes 2 hours and costs 50 GP. Afterward you can prepare the spell like
+        the other spells in your spellbook.
+        \n<b>Copying the Book.</b> You can copy a spell from your spellbook into
+        another book. This is like copying a new spell into your spellbook but
+        faster, since you already know how to cast the spell. You need spend
+        only 1 hour and 10 GP for each level of the copied spell.
+        \nIf you lose your spellbook, you can use the same procedure to
+        transcribe the Wizard spells that you have prepared into a new spellbook.
+        Filling out the remainder of the new book requires you to find new spells
+        to do so. For this reason, many wizards keep a backup spellbook.
+    </string>
+
+    <string name="paladin_wow_spellcasting_info">
+        You have learned to cast spells through prayer and meditation. See chapter 7 for
+        the rules on spellcasting. The information below details how you use those
+        rules with Paladin spells, which appear in the Paladin spell list later in
+        the class's description.
+        \n<b>Spell Slots.</b> The Paladin Features table shows how many spell slots
+        you have to cast your level 1+ spells. You regain all expended slots
+        when you finish a Long Rest.
+        \n<b>Prepared Spells of Level 1+.</b> You prepare the list of level 1+ spells
+        that are available for you to cast with this feature. To start, choose two
+        level 1 Paladin spells. Heroism and Searing Smite are recommended.
+        \nThe number of spells on your list increases as you gain Paladin levels,
+        as shown in the Prepared Spells column of the Paladin Features table. Whenever
+        that number increases, choose additional Paladin spells until the number of
+        spells on your list matches the number in the Paladin Features table. The chosen
+        spells must be of a level for which you have spell slots. For example, if you're a
+        level 5 Paladin, your list of prepared spells can include six Paladin spells of
+        level 1 or 2 in any combination.
+        \nIf another Paladin feature gives you spells that you always have prepared,
+        those spells don't count against the number of spells you can prepare with this
+        feature, but those spells otherwise count as Paladin spells for you.
+        \n<b>Changing Your Prepared Spells.</b> Whenever you finish a Long Rest,
+        you can replace one spell on your list with another Paladin spell for which
+        you have spell slots.
+        \n<b>Spellcasting Ability.</b> Charisma is your spellcasting ability for your Paladin spells.
+        \n<b>Spellcasting Focus.</b> You can use a Holy Symbol as a Spellcasting Focus
+        for your Paladin spells.
+    </string>
+
+    <string name="priest_spellcasting_info">
+        You have learned to cast spells through prayer and meditation. See chapter 7 for
+        the rules on spellcasting. The information below details how you use those rules
+        with Cleric spells, which appear on the Cleric spell list later in the class\'s
+        description.
+        \n<b>Cantrips.</b> You know three cantrips of your choice from the Cleric spell
+        list. Guidance, Sacred Flame, and Thaumaturgy are recommended.
+        \nWhenever you gain a Cleric level, you can replace one of your cantrips with
+        another cantrip of your choice from the Cleric spell list.
+        \nWhen you reach Cleric levels 4 and 10, you learn another cantrip of your choice
+        from the Cleric spell list, as shown in the Cantrips column of the Cleric Features table.
+        \n<b>Spell Slots.</b> The Cleric Features table shows how many spell slots you have to
+        cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.
+        \n<b>Prepared Spells of Level 1+.</b> You prepare the list of level 1+ spells that
+        are available for you to cast with this feature. To start, choose four level 1 spells
+        from the Cleric spell list. Bless, Cure Wounds, Guiding Bolt, and Shield of Faith
+        are recommended.
+        \nThe number of spells on your list increases as you gain Cleric levels, as shown in
+        the Prepared Spells column of the Cleric Features table. Whenever that number
+        increases, choose additional spells from the Cleric spell list until the number
+        of spells on your list matches the number on the table. The chosen spells must
+        be of a level for which you have spell slots. For example, if you\'re a level 3 Cleric,
+        your list of prepared spells can include six spells of levels 1 and 2 in any combination.
+        \nIf another Cleric feature gives you spells that you always have prepared, those spells
+        don't count against the number of spells you can prepare with this feature, but
+        those spells otherwise count as Cleric spells for you.
+        \n<b>Changing Your Prepared Spells.</b> Whenever you finish a Long Rest, you can
+        change your list of prepared spells, replacing any of the spells there with other
+        Cleric spells for which you have spell slots.
+        \n<b>Spellcasting Ability.</b> Wisdom is your spellcasting ability for your Cleric spells.
+        \n<b>Spellcasting Focus.</b> You can use a Holy Symbol as a Spellcasting Focus
+        for your Cleric spells.
+    </string>
+
+    <string name="warlock_wow_spellcasting_info">
+        <b>ELDRITCH INVOCATIONS</b>
+        \nYou have unearthed Eldritch Invocations, pieces of forbidden knowledge that
+        imbue you with an abiding magical ability or other lessons. You gain one invocation
+        of your choice, such as Pact of the Tome. Invocations are described in the
+        "Eldritch Invocation Options" section later in this class\'s description.
+        \n<b>Prerequisites.</b> If an invocation has a prerequisite, you must meet it
+        to learn that invocation. For example, if an invocation requires you to be a level
+        5+ Warlock, you can select the invocation once you reach Warlock level 5.
+        \n<b>Replacing and Gaining Invocations.</b> Whenever you gain a Warlock level, you
+        can replace one of your invocations with another one for which you qualify. You can\'t
+        replace an invocation if it's a prerequisite for another invocation that you have.
+        \nWhen you gain certain Warlock levels, you gain more invocations of your choice,
+        as shown in the Invocations column of the Warlock Features table.
+        \nYou can't pick the same invocation more than once unless its description says otherwise.
+        \n\n<b>PACT MAGIC</b>
+        \nThrough occult ceremony, you have formed a pact with a mysterious entity to gain
+        magical powers. The entity is a voice in the shadows—its identity unclear—but its
+        boon to you is concrete: the ability to cast spells. See chapter 7 for the rules on
+        spellcasting. The information below details how you use those rules with Warlock spells,
+        which appear in the Warlock spell list later in the class\'s description.
+        \n<b>Cantrips.</b> You know two Warlock cantrips of your choice. Eldritch Blast and
+        Prestidigitation are recommended. Whenever you gain a Warlock level, you can replace
+        one of your cantrips from this feature with another Warlock cantrip of your choice.
+        \nWhen you reach Warlock levels 4 and 10, you learn another Warlock cantrip of your choice,
+        as shown in the Cantrips column of the Warlock Features table.
+        \n<b>Spell Slots.</b> The Warlock Features table shows how many spell slots you have
+        to cast your Warlock spells of levels 1–5. The table also shows the level of those slots,
+        all of which are the same level. You regain all expended Pact Magic spell slots when
+        you finish a Short or Long Rest.
+        \nFor example, when you're a level 5 Warlock, you have two level 3 spell slots.
+        To cast the level 1 spell Witch Bolt, you must spend one of those slots, and you
+        cast it as a level 3 spell.
+        \n<b>Prepared Spells of Level 1+.</b> You prepare the list of level 1+ spells that
+        are available for you to cast with this feature. To start, choose two level 1 Warlock
+        spells. Charm Person and Hex are recommended.
+        \nThe number of spells on your list increases as you gain Warlock levels, as shown in
+        the Prepared Spells column of the Warlock Features table. Whenever that number
+        increases, choose additional Warlock spells until the number of spells on your list
+        matches the number in the table. The chosen spells must be of a level no higher than
+        what\'s shown in the table's Slot Level column for your level. When you reach level 6,
+        for example, you learn a new Warlock spell, which can be of levels 1–3.
+        \nIf another Warlock feature gives you spells that you always have prepared, those
+        spells don\'t count against the number of spells you can prepare with this feature,
+        but those spells otherwise count as Warlock spells for you.
+        \n<b>Changing Your Prepared Spells.</b> Whenever you gain a Warlock level,
+        you can replace one spell on your list with another Warlock spell of an eligible level.
+        \n<b>Spellcasting Ability.</b> Charisma is the spellcasting ability for your Warlock spells.
+        \n<b>Spellcasting Focus.</b> You can use an Arcane Focus as a Spellcasting Focus for
+        your Warlock spells.
+    </string>
+
 </resources>

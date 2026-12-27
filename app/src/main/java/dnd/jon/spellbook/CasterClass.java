@@ -25,13 +25,9 @@ public enum CasterClass implements NameDisplayable {
     EVOKER(12, R.string.evoker, "Evoker", false),
     HUNTER(13, R.string.hunter, "Hunter", false),
     MAGE(14, R.string.mage, "Mage", false),
-    MONK(15, R.string.monk, "Monk", false),
-    PALADIN_WOW(16, R.string.paladin_wow, "Paladin (WoW)", false),
+    PALADIN_WOW(15, R.string.paladin_wow, "Paladin (WoW)", false),
     PRIEST(17, R.string.priest, "Priest", false),
-    ROGUE_WOW(18, R.string.rogue_wow, "Rogue (WoW)", false),
-    SHAMAN(19, R.string.shaman, "Shaman (WoW)", false),
-    WARLOCK_WOW(20, R.string.warlock_wow, "Warlock (WoW)", false),
-    WARRIOR(21, R.string.warrior, "Warrior", false);
+    WARLOCK_WOW(17, R.string.warlock_wow, "Warlock (WoW)", false);
 
 
     final private int value;

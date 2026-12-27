@@ -77,16 +77,12 @@ public class SpellFilterStatus extends BaseObservable implements Parcelable {
     }
 
     boolean hiddenByFilter(Spell spell, StatusFilterField sff) {
-        switch (sff) {
-            case FAVORITES:
-                return !isFavorite(spell);
-            case PREPARED:
-                return !isPrepared(spell);
-            case KNOWN:
-                return !isKnown(spell);
-            default:
-                return false;
-        }
+        return switch (sff) {
+            case FAVORITES -> !isFavorite(spell);
+            case PREPARED -> !isPrepared(spell);
+            case KNOWN -> !isKnown(spell);
+            default -> false;
+        };
     }
 
     SpellStatus getStatus(UUID spellID) { return spellStatusMap.get(spellID); }

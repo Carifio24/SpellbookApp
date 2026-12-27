@@ -9,7 +9,6 @@ from uuid import uuid4
 NONZERO_LEVEL_SCHOOL_PATTERN = r"Level ([1-9]) ([a-zA-Z]+)"
 CANTRIP_SCHOOL_PATTERN = r"([a-zA-Z]+) Cantrip"
 LEVEL_SCHOOL_PATTERN = re.compile(f"(?:{NONZERO_LEVEL_SCHOOL_PATTERN})|(?:{CANTRIP_SCHOOL_PATTERN})")
-print(LEVEL_SCHOOL_PATTERN)
 CONCENTRATION_PREFIX = "Concentration, up to "
 RITUAL_ENDING = " or Ritual"
 HIGHER_LEVEL_PREFIX_1 = "Using a Higher-Level Spell Slot. "
@@ -25,6 +24,8 @@ PATTERNS = {
     "duration": DURATION_PATTERN,
     "range": RANGE_PATTERN,
 }
+
+DUPLICATE_CLASSES = ["Druid", "Paladin", "Rogue", "Warlock"]
 
 COMPONENTS_PARSE_PATTERN = re.compile(r"([VSM, ]+) ?(\(.+\))?")
 
@@ -58,7 +59,6 @@ def parse_5e_tools_spells(
         level_school_text = level_school_el.text
         m = LEVEL_SCHOOL_PATTERN.match(level_school_text)
         cantrip = not m.group(1)
-        print(m, m.group(0), m.group(1), m.group(3))
         spell["level"] = int(m.group(1)) if not cantrip else 0
         school = m.group(3 if cantrip else 2)
         spell["school"] = school
@@ -123,13 +123,23 @@ def parse_5e_tools_spells(
         classes = []
         if classes_row_subitems:
             classes_header = classes_row_subitems[0]
-            if not classes_header.text.startswith("Classes:"):
+            if classes_header.text.startswith("Classes:"):
                 classes_elements = classes_row.find_all("span")[1:]
-                classes = set(text for el in classes_elements if (text := el.text) != ", ")
+                for el in classes_elements:
+                    class_name = el.text
+                    if class_name == ", ":
+                        continue
+                    if class_name in DUPLICATE_CLASSES:
+                        a = el.find("a")
+                        url = a.get("href").lower()
+                        if url.endswith("wow"):
+                            class_name += " (WoW)"
+                    classes.append(class_name)
+
         spell["classes"] = list(classes)
-    
+
         spells.append(spell)
-    
+
     with open(output_path, 'w') as f:
         json.dump(spells, f, sort_keys=True, ensure_ascii=True, indent=4)
 

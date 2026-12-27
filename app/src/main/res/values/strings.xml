@@ -381,13 +381,9 @@
     <string name="evoker">Evoker</string>
     <string name="hunter">Hunter</string>
     <string name="mage">Mage</string>
-    <string name="monk">Monk</string>
     <string name="paladin_wow">Paladin (WoW)</string>
     <string name="priest">Priest</string>
-    <string name="rogue_wow">Rogue (WoW)</string>
-    <string name="shaman">Shaman</string>
     <string name="warlock_wow">Warlock (WoW)</string>
-    <string name="warrior">Warrior</string>
 
     <!-- Type names -->
     <string name="special">Special</string>

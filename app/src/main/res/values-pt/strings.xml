@@ -372,6 +372,17 @@
     <string name="warlock">Bruxo</string>
     <string name="wizard">Mago</string>
 
+    <!-- WoW classes -->
+    <string name="death_knight">Cavaliero da Morte</string>
+    <string name="demon_hunter">Caçador de Demônios</string>
+    <string name="druid_wow">Druida (WoW)</string>
+    <string name="evoker">Conjurante</string>
+    <string name="hunter">Caçador</string>
+    <string name="mage">Mago (WoW)</string>
+    <string name="paladin_wow">Paladino (WoW)</string>
+    <string name="priest">Sacerdote</string>
+    <string name="warlock_wow">Bruxo (WoW)</string>
+
     <!-- Type names -->
     <string name="special">Especial</string>
 
