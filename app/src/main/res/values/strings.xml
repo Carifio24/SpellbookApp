@@ -621,6 +621,8 @@
     <string name="export_all_title">Export All Content</string>
     <string name="import_content_title">Import Content</string>
     <string name="theme">Theme</string>
+    <string name="content_preferences">Content preferences</string>
+    <string name="show_wow_classes_title">Show WoW classes</string>
 
     <!-- Locations -->
     <string name="spell_lists_location">Spell lists location</string>
@@ -651,6 +653,9 @@
 
     <!-- Content descriptions -->
     <string name="book_background_description">Book background image</string>
+
+    <!-- Show WoW classes -->
+    <string name="show_wow_classes_key" translatable="false">show_wow_classes</string>
 
     <!-- Language-chooser format strings -->
     <string name="spells_filename_language" translatable="false">Spells_%1$s.json</string>
