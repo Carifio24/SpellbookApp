@@ -920,8 +920,12 @@ public class MainActivity extends SpellbookActivity
         final List<String[]> groups = new ArrayList<>();
         groups.add(getResources().getStringArray(array.basics_items));
         groups.add(getResources().getStringArray(array.casting_spell_items));
-        final String[] casterNames = DisplayUtils.getDisplayNames(this, CasterClass.class);
+
+        final boolean showWoW = PreferenceManager.getDefaultSharedPreferences(this).getBoolean(getString(string.show_wow_classes_key), true);
+        final CasterClass[] classes = showWoW ? LocalizationUtils.supportedClasses() : LocalizationUtils.supportedCoreClasses();
+        final String[] casterNames = DisplayUtils.getDisplayNames(this, classes, (ctx, cls) -> ctx.getString(cls.getDisplayNameID()));
         groups.add(casterNames);
+
 
         // For each group, get the text that corresponds to each child
         // Here, entries with the same index correspond to one another
@@ -931,7 +935,7 @@ public class MainActivity extends SpellbookActivity
         final List<Integer> castingSpellIDs = new ArrayList<>(Arrays.asList(string.casting_time_info, string.range_info, string.components_info,
                 string.duration_info, string.targets, string.areas_of_effect, string.saving_throws,
                 string.attack_rolls, string.combining_magical_effects, string.casting_in_armor));
-        final List<Integer> classInfoIDs = IntStream.of(LocalizationUtils.supportedSpellcastingInfoIDs()).boxed().collect(Collectors.toList());
+        final List<Integer> classInfoIDs = IntStream.of(LocalizationUtils.supportedSpellcastingInfoIDs(showWoW)).boxed().collect(Collectors.toList());
         final List<List<Integer>> childTextLists = new ArrayList<>(Arrays.asList(basicsIDs, castingSpellIDs, classInfoIDs));
 
         // Create maps of the form group -> list of children, and group -> list of children's text
@@ -950,8 +954,10 @@ public class MainActivity extends SpellbookActivity
         // Create the adapter
         rightAdapter = new NavExpandableListAdapter(this, rightNavGroups, childData, childTextIDs, tableIDs);
         rightExpLV.setAdapter(rightAdapter);
-        final View rightHeaderView = getLayoutInflater().inflate(layout.right_expander_header, null);
-        rightExpLV.addHeaderView(rightHeaderView);
+        if (rightExpLV.getHeaderViewsCount() == 0) {
+            final View rightHeaderView = getLayoutInflater().inflate(layout.right_expander_header, null);
+            rightExpLV.addHeaderView(rightHeaderView);
+        }
 
         // Set the callback that displays the appropriate popup when the list item is clicked
         rightExpLV.setOnChildClickListener((ExpandableListView elView, View view, int gp, int cp, long id) -> {
@@ -1533,6 +1539,9 @@ public class MainActivity extends SpellbookActivity
 
     @Override
     public void onSharedPreferenceChanged(SharedPreferences sharedPreferences, String key) {
+        if (key == null) {
+            return;
+        }
         if (key.equals(getString(string.spell_slot_locations))) {
             updateFABVisibility(navController.getCurrentDestination());
             updateSpellSlotMenuVisibility();
@@ -1556,6 +1565,11 @@ public class MainActivity extends SpellbookActivity
             final String parchment = getString(string.parchment);
             final String option = sharedPreferences.getString(key, parchment);
             updateTheme(SpellbookUtils.themeFromString(this, option));
+        } else if (key.equals(getString(string.show_wow_classes_key))) {
+            setupRightNav();
+            final boolean useWoW = sharedPreferences.getBoolean(key, true);
+            viewModel.setUseWoWClasses(useWoW);
+            viewModel.setFilterNeeded();
         }
     }
 
@@ -1701,7 +1715,6 @@ public class MainActivity extends SpellbookActivity
         }
         return fragments;
     }
-
 
     private void displayToastMessageFromEvent(Event<String> toastEvent) {
         final String message = toastEvent.getContentIfHandled();

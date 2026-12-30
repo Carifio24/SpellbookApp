@@ -184,6 +184,7 @@ class SpellCodec {
         // Classes
         JSONArray classesArray = json.getJSONArray(CLASSES_KEY);
         for (int i = 0; i < classesArray.length(); i++) {
+            final CasterClass cls = classGetter.apply(classesArray.getString(i));
             b.addClass(classGetter.apply(classesArray.getString(i)));
         }
 

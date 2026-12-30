@@ -44,6 +44,15 @@ public class LocalizationUtils {
         put(CasterClass.SORCERER, R.string.sorcerer_spellcasting_info);
         put(CasterClass.WARLOCK, R.string.warlock_spellcasting_info);
         put(CasterClass.WIZARD, R.string.wizard_spellcasting_info);
+        put(CasterClass.DEATH_KNIGHT, R.string.death_knight_spellcasting_info);
+        put(CasterClass.DEMON_HUNTER, R.string.demon_hunter_spellcasting_info);
+        put(CasterClass.DRUID_WOW, R.string.druid_wow_spellcasting_info);
+        put(CasterClass.EVOKER, R.string.evoker_spellcasting_info);
+        put(CasterClass.HUNTER, R.string.hunter_spellcasting_info);
+        put(CasterClass.MAGE, R.string.mage_spellcasting_info);
+        put(CasterClass.PALADIN_WOW, R.string.paladin_wow_spellcasting_info);
+        put(CasterClass.PRIEST, R.string.priest_spellcasting_info);
+        put(CasterClass.WARLOCK_WOW, R.string.warlock_wow_spellcasting_info);
     }};
 
     static Locale getLocale() {
@@ -96,7 +105,10 @@ public class LocalizationUtils {
         return Arrays.stream(items).mapToInt(map::get).toArray();
     }
     static int[] supportedTableLayoutIDs() { return supportedIDs(supportedCoreClasses(), tableLayoutIDs); }
-    static int[] supportedSpellcastingInfoIDs() { return supportedIDs(supportedCoreClasses(), spellcastingInfoIDs); }
+    static int[] supportedSpellcastingInfoIDs(boolean showWoW) {
+        final CasterClass[] classes = showWoW ? supportedClasses() : supportedCoreClasses();
+        return supportedIDs(classes, spellcastingInfoIDs);
+    }
 
     // BCP language codes are in BCP 47 format
     // https://appmakers.dev/bcp-47-language-codes-list/

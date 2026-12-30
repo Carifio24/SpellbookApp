@@ -103,6 +103,7 @@ public class SpellbookViewModel extends ViewModel implements Filterable {
     private final MutableLiveData<Spell> currentSpellLD;
     private final MutableLiveData<Boolean> currentUseExpandedLD;
     private final MutableLiveData<Boolean> spellTableVisibleLD;
+    private final MutableLiveData<Boolean> useWoWClassesLD;
     private SpellCodec spellCodec;
     private final MutableLiveData<Spell> currentEditingSpellLD;
 
@@ -179,6 +180,8 @@ public class SpellbookViewModel extends ViewModel implements Filterable {
 
         this.currentUseExpandedLD = new MutableLiveData<>();
         this.spellTableVisibleLD = new MutableLiveData<>();
+        final boolean showWoWClasses = sharedPreferences.getBoolean(application.getString(R.string.show_wow_classes_key), true);
+        this.useWoWClassesLD = new MutableLiveData<>(showWoWClasses);
 
         // Load the settings and the character profile
         this.settings = loadSettings();
@@ -277,6 +280,11 @@ public class SpellbookViewModel extends ViewModel implements Filterable {
     LiveData<Boolean> currentSpellKnownLD() { return currentSpellKnownLD; }
     LiveData<Void> spellFilterEvent() { return spellFilterEventLD; }
     LiveData<Spell> currentEditingSpell() { return currentEditingSpellLD; }
+    LiveData<Boolean> useWoWClasses() { return useWoWClassesLD; }
+    boolean usingWoWClasses() { return useWoWClassesLD.getValue(); }
+    void setUseWoWClasses(boolean use) {
+        useWoWClassesLD.postValue(use);
+    }
 
     void setCurrentSpell(Spell spell) {
         currentSpellLD.setValue(spell);

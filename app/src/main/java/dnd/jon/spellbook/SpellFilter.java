@@ -3,6 +3,7 @@ package dnd.jon.spellbook;
 import android.util.Pair;
 import android.widget.Filter;
 
+import java.util.Collection;
 import java.util.HashSet;
 import java.util.List;
 import java.util.ArrayList;
@@ -189,7 +190,11 @@ class SpellFilter extends Filter {
             final SortFilterStatus sortFilterStatus = viewModel.getSortFilterStatus();
             final SpellFilterStatus spellFilterStatus = viewModel.getSpellFilterStatus();
             final Source[] visibleSources = sortFilterStatus.getVisibleSources(true).toArray(new Source[0]);
-            final CasterClass[] visibleClasses = sortFilterStatus.getVisibleClasses(true).toArray(new CasterClass[0]);
+            Collection<CasterClass> classes = sortFilterStatus.getVisibleClasses(true);
+            if (!viewModel.usingWoWClasses()) {
+                classes.removeIf(cls -> !cls.isCore());
+            }
+            final CasterClass[] visibleClasses = classes.toArray(new CasterClass[0]);
             final School[] visibleSchools = sortFilterStatus.getVisibleSchools(true).toArray(new School[0]);
             final CastingTime.CastingTimeType[] visibleCastingTimeTypes = sortFilterStatus.getVisibleCastingTimeTypes(true).toArray(new CastingTime.CastingTimeType[0]);
             final Duration.DurationType[] visibleDurationTypes = sortFilterStatus.getVisibleDurationTypes(true).toArray(new Duration.DurationType[0]);
