@@ -15732,7 +15732,7 @@
             "S",
             "M"
         ],
-        "desc": "Ao conjurar a magia, escolha se ela cria antipatia ou simpatia, e escolha como alvo uma criatura ou objeto que seja Enorme ou menor. Ent\u00e3o especifique um tipo de criatura, como drag\u00f5es vermelhos, goblins ou vampiros. Uma criatura do tipo escolhido faz um teste de resist\u00eancia de Sabedoria quando chega a 120 p\u00e9s do alvo. Sua escolha de antipatia ou simpatia determina o que acontece com uma criatura quando ela falha nesse teste: Antipatia. A criatura tem a condi\u00e7\u00e3o Assustado. A criatura Assustada deve usar seu movimento em seus turnos para chegar o mais longe poss\u00edvel do alvo, movendo-se pela rota mais segura. Simpatia. A criatura tem a condi\u00e7\u00e3o Encantado. A criatura Encantada deve usar seu movimento em seus turnos para chegar o mais perto poss\u00edvel do alvo, movendo-se pela rota mais segura. Se a criatura estiver a 5 p\u00e9s do alvo, ela n\u00e3o pode se afastar voluntariamente. Se o alvo causar dano \u00e0 criatura Encantada, essa criatura pode fazer um teste de resist\u00eancia de Sabedoria para encerrar o efeito, conforme descrito abaixo. Encerrando o Efeito. Se a criatura Assustada ou Encantada terminar seu turno a mais de 120 p\u00e9s de dist\u00e2ncia do alvo, a criatura faz um teste de resist\u00eancia de Sabedoria. Em um teste bem-sucedido, a criatura n\u00e3o \u00e9 mais afetada pelo alvo. Uma criatura que fizer um teste bem-sucedido contra esse efeito fica imune a ele por 1 minuto, ap\u00f3s o qual pode ser afetada novamente.",
+        "desc": "Ao conjurar a magia, escolha se ela cria antipatia ou simpatia, e escolha como alvo uma criatura ou objeto que seja Enorme ou menor. Ent\u00e3o especifique um tipo de criatura, como drag\u00f5es vermelhos, goblins ou vampiros. Uma criatura do tipo escolhido faz um teste de resist\u00eancia de Sabedoria quando chega a 36 metros do alvo. Sua escolha de antipatia ou simpatia determina o que acontece com uma criatura quando ela falha nesse teste: Antipatia. A criatura tem a condi\u00e7\u00e3o Assustado. A criatura Assustada deve usar seu movimento em seus turnos para chegar o mais longe poss\u00edvel do alvo, movendo-se pela rota mais segura. Simpatia. A criatura tem a condi\u00e7\u00e3o Encantado. A criatura Encantada deve usar seu movimento em seus turnos para chegar o mais perto poss\u00edvel do alvo, movendo-se pela rota mais segura. Se a criatura estiver a 5 p\u00e9s do alvo, ela n\u00e3o pode se afastar voluntariamente. Se o alvo causar dano \u00e0 criatura Encantada, essa criatura pode fazer um teste de resist\u00eancia de Sabedoria para encerrar o efeito, conforme descrito abaixo. Encerrando o Efeito. Se a criatura Assustada ou Encantada terminar seu turno a mais de 36 metros de dist\u00e2ncia do alvo, a criatura faz um teste de resist\u00eancia de Sabedoria. Em um teste bem-sucedido, a criatura n\u00e3o \u00e9 mais afetada pelo alvo. Uma criatura que fizer um teste bem-sucedido contra esse efeito fica imune a ele por 1 minuto, ap\u00f3s o qual pode ser afetada novamente.",
         "duration": "10 dias",
         "id": "948b8cb3-6940-4912-9086-05906ce3fd77",
         "level": 8,
@@ -17656,7 +17656,7 @@
             "S",
             "M"
         ],
-        "desc": "Voc\u00ea pode conjurar esta magia somente \u00e0 noite. Escolha at\u00e9 tr\u00eas cad\u00e1veres de Humanoides M\u00e9dios ou Pequenos dentro do alcance. Cada um se torna um Ghoul sob seu controle (veja o Monster Manual para seu bloco de estat\u00edsticas). Como uma A\u00e7\u00e3o B\u00f4nus em cada um dos seus turnos, voc\u00ea pode comandar mentalmente qualquer criatura que voc\u00ea animou com esta magia se a criatura estiver a at\u00e9 120 p\u00e9s de voc\u00ea (se voc\u00ea controlar m\u00faltiplas criaturas, voc\u00ea pode comandar qualquer uma delas ao mesmo tempo, emitindo o mesmo comando para elas). Voc\u00ea decide qual a\u00e7\u00e3o a criatura tomar\u00e1 e para onde ela se mover\u00e1 em seu pr\u00f3ximo turno, ou voc\u00ea pode emitir um comando geral, como proteger um lugar espec\u00edfico. Se voc\u00ea n\u00e3o emitir nenhum comando, a criatura realiza a a\u00e7\u00e3o Esquivar e se move apenas para evitar danos. Uma vez dada uma ordem, a criatura continua a segui-la at\u00e9 que sua tarefa seja conclu\u00edda. A criatura fica sob seu controle por 24 horas, ap\u00f3s o que ela para de obedecer a qualquer comando que voc\u00ea tenha dado a ela. Para manter o controle da criatura por mais 24 horas, voc\u00ea deve conjurar esta magia na criatura antes que o per\u00edodo atual de 24 horas termine. Este uso da magia reafirma seu controle sobre at\u00e9 tr\u00eas criaturas que voc\u00ea animou com esta magia, em vez de animar novas.",
+        "desc": "Voc\u00ea pode conjurar esta magia somente \u00e0 noite. Escolha at\u00e9 tr\u00eas cad\u00e1veres de Humanoides M\u00e9dios ou Pequenos dentro do alcance. Cada um se torna um Ghoul sob seu controle (veja o Monster Manual para seu bloco de estat\u00edsticas). Como uma A\u00e7\u00e3o B\u00f4nus em cada um dos seus turnos, voc\u00ea pode comandar mentalmente qualquer criatura que voc\u00ea animou com esta magia se a criatura estiver a at\u00e9 36 metros de voc\u00ea (se voc\u00ea controlar m\u00faltiplas criaturas, voc\u00ea pode comandar qualquer uma delas ao mesmo tempo, emitindo o mesmo comando para elas). Voc\u00ea decide qual a\u00e7\u00e3o a criatura tomar\u00e1 e para onde ela se mover\u00e1 em seu pr\u00f3ximo turno, ou voc\u00ea pode emitir um comando geral, como proteger um lugar espec\u00edfico. Se voc\u00ea n\u00e3o emitir nenhum comando, a criatura realiza a a\u00e7\u00e3o Esquivar e se move apenas para evitar danos. Uma vez dada uma ordem, a criatura continua a segui-la at\u00e9 que sua tarefa seja conclu\u00edda. A criatura fica sob seu controle por 24 horas, ap\u00f3s o que ela para de obedecer a qualquer comando que voc\u00ea tenha dado a ela. Para manter o controle da criatura por mais 24 horas, voc\u00ea deve conjurar esta magia na criatura antes que o per\u00edodo atual de 24 horas termine. Este uso da magia reafirma seu controle sobre at\u00e9 tr\u00eas criaturas que voc\u00ea animou com esta magia, em vez de animar novas.",
         "duration": "Instant\u00e2neo",
         "higher_level": "Se voc\u00ea usar um slot de magia de n\u00edvel 7, voc\u00ea pode animar ou reassumir o controle sobre quatro Ghouls. Se voc\u00ea usar um slot de magia de n\u00edvel 8, voc\u00ea pode animar ou reassumir o controle sobre cinco Ghouls ou dois Ghasts ou Wights. Se voc\u00ea usar um slot de magia de n\u00edvel 9, voc\u00ea pode animar ou reassumir o controle sobre seis Ghouls, tr\u00eas Ghasts ou Wights, ou duas M\u00famias. Veja o Monster Manual para esses blocos de estat\u00edsticas.",
         "id": "b42ace9a-f1ad-40ad-aa69-9fb0f833b25e",
@@ -24098,7 +24098,7 @@
         ],
         "desc": "Escolha uma criatura dentro do alcance que tenha 0 Pontos de Vida e n\u00e3o esteja morta. A criatura se torna Est\u00e1vel.",
         "duration": "Instant\u00e2neo",
-        "higher_level": "O alcance dobra quando voc\u00ea atinge os n\u00edveis 5 (30 p\u00e9s), 11 (60 p\u00e9s) e 17 (120 p\u00e9s).",
+        "higher_level": "O alcance dobra quando voc\u00ea atinge os n\u00edveis 5 (30 p\u00e9s), 11 (60 p\u00e9s) e 17 (36 metros).",
         "id": "9f2d2153-28a1-495f-8750-89d993e05a3d",
         "level": 0,
         "locations": [
@@ -26830,7 +26830,7 @@
             }
         ],
         "name": "Melodia Disruptiva",
-        "range": "120 p\u00e9s",
+        "range": "36 metros",
         "school": "Abjura\u00e7\u00e3o"
     },
     {
@@ -26857,7 +26857,7 @@
             }
         ],
         "name": "Dist\u00e2ncia Distorcida",
-        "range": "120 p\u00e9s",
+        "range": "36 metros",
         "school": "Ilus\u00e3o"
     },
     {
@@ -26999,7 +26999,7 @@
             }
         ],
         "name": "Consci\u00eancia Fragmentada",
-        "range": "120 p\u00e9s",
+        "range": "36 metros",
         "school": "Adivinha\u00e7\u00e3o"
     },
     {
@@ -27027,7 +27027,7 @@
         ],
         "material": "Um punhado de terra de sepultura",
         "name": "Cemit\u00e9rio",
-        "range": "120 p\u00e9s",
+        "range": "36 metros",
         "school": "Necromancia"
     },
     {
@@ -27076,7 +27076,7 @@
             }
         ],
         "name": "Drag\u00e3o Ilus\u00f3rio",
-        "range": "120 p\u00e9s",
+        "range": "36 metros",
         "school": "Ilus\u00e3o"
     },
     {
@@ -27103,7 +27103,7 @@
             }
         ],
         "name": "Semear a d\u00favida",
-        "range": "120 p\u00e9s",
+        "range": "36 metros",
         "school": "Encantamento"
     },
     {
@@ -27443,7 +27443,7 @@
         ],
         "material": "Uma lente distorcida",
         "name": "Base incerta",
-        "range": "120 p\u00e9s",
+        "range": "36 metros",
         "school": "Ilus\u00e3o"
     },
     {
@@ -27469,7 +27469,7 @@
             }
         ],
         "name": "Vis\u00e3o de eras transversais",
-        "range": "120 p\u00e9s",
+        "range": "36 metros",
         "school": "Ilus\u00e3o"
     },
     {
@@ -27579,7 +27579,7 @@
         "casting_time": "Ação",
         "classes": [
             "Mago",
-            "Mago"
+            "Mago (WoW)"
         ],
         "components": [
             "V",
@@ -27592,11 +27592,11 @@
         "locations": [
             {
                 "page": 78,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Pulso Arcano",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -27616,7 +27616,7 @@
         "locations": [
             {
                 "page": 27,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Fúria",
@@ -27640,7 +27640,7 @@
         "locations": [
             {
                 "page": 31,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Ataque Azul",
@@ -27662,7 +27662,7 @@
         "locations": [
             {
                 "page": 14,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Correntes de Gelo",
@@ -27684,7 +27684,7 @@
         "locations": [
             {
                 "page": 19,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Consumir Alma",
@@ -27706,7 +27706,7 @@
         "locations": [
             {
                 "page": 14,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Aperto da Morte",
@@ -27730,11 +27730,11 @@
         "locations": [
             {
                 "page": 32,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Ébano Poderoso",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Transmutação"
     },
     {
@@ -27753,11 +27753,11 @@
         "locations": [
             {
                 "page": 78,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Abraço Entrópico",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Necromancia"
     },
     {
@@ -27775,11 +27775,11 @@
         "locations": [
             {
                 "page": 20,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Fel Rush",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Transmutação"
     },
     {
@@ -27799,7 +27799,7 @@
         "locations": [
             {
                 "page": 37,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Armadilha de congelamento",
@@ -27810,7 +27810,7 @@
         "casting_time": "Ação",
         "classes": [
             "Mago",
-            "Mago"
+            "Mago (WoW)"
         ],
         "components": [
             "V",
@@ -27823,11 +27823,11 @@
         "locations": [
             {
                 "page": 41,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Nova de gelo",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -27845,11 +27845,11 @@
         "locations": [
             {
                 "page": 20,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Golpe Infernal",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -27868,7 +27868,7 @@
         "locations": [
             {
                 "page": 32,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Chama Viva",
@@ -27891,7 +27891,7 @@
         "locations": [
             {
                 "page": 26,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Fogo lunar",
@@ -27913,11 +27913,11 @@
         "locations": [
             {
                 "page": 15,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Golpe Rúnico",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -27935,18 +27935,18 @@
         "locations": [
             {
                 "page": 15,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Golpe Flagelo",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Necromancia"
     },
     {
         "casting_time": "Ação",
         "classes": [
             "Clérigo",
-            "Padre"
+            "Sacerdote"
         ],
         "components": [
             "V"
@@ -27958,7 +27958,7 @@
         "locations": [
             {
                 "page": 55,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Palavra Sombra: Dor",
@@ -27981,7 +27981,7 @@
         "locations": [
             {
                 "page": 21,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Glaive de arremesso",
@@ -28004,11 +28004,11 @@
         "locations": [
             {
                 "page": 15,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Sangue Vampírico",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Necromancia"
     },
     {
@@ -28028,11 +28028,11 @@
         "locations": [
             {
                 "page": 49,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Consagração",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -28052,7 +28052,7 @@
         "locations": [
             {
                 "page": 64,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Maldição da Agonia",
@@ -28074,7 +28074,7 @@
         "locations": [
             {
                 "page": 14,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Morte e Decadência",
@@ -28098,11 +28098,11 @@
         "locations": [
             {
                 "page": 31,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Sopro de Sonho",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Abjuração"
     },
     {
@@ -28122,7 +28122,7 @@
         "locations": [
             {
                 "page": 32,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Erupção",
@@ -28145,11 +28145,11 @@
         "locations": [
             {
                 "page": 20,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Raio ocular",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -28168,11 +28168,11 @@
         "locations": [
             {
                 "page": 26,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Espreita Selvagem",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Transmutação"
     },
     {
@@ -28190,7 +28190,7 @@
         "locations": [
             {
                 "page": 20,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Marca Ardente",
@@ -28212,11 +28212,11 @@
         "locations": [
             {
                 "page": 14,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Foice de Gelo",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -28235,11 +28235,11 @@
         "locations": [
             {
                 "page": 26,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Rugido de Ursoc",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Transmutação"
     },
     {
@@ -28257,7 +28257,7 @@
         "locations": [
             {
                 "page": 21,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Sigilo da Chama",
@@ -28283,7 +28283,7 @@
         "locations": [
             {
                 "page": 31,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "material": "Uma escama de dragão",
@@ -28306,11 +28306,11 @@
         "locations": [
             {
                 "page": 19,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Espinhos Demoníacos",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Transmutação"
     },
     {
@@ -28331,7 +28331,7 @@
         "locations": [
             {
                 "page": 32,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Flor de Esmeralda",
@@ -28342,7 +28342,7 @@
         "casting_time": "Ação",
         "classes": [
             "Mago",
-            "Mago"
+            "Mago (WoW)"
         ],
         "components": [
             "V",
@@ -28355,11 +28355,11 @@
         "locations": [
             {
                 "page": 41,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Rajada",
-        "range": "120 pés",
+        "range": "36 metros",
         "school": "Evocação"
     },
     {
@@ -28378,11 +28378,11 @@
         "locations": [
             {
                 "page": 49,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Oração Guiada",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -28403,11 +28403,11 @@
         "locations": [
             {
                 "page": 65,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Mão de Gul&#39;dan",
-        "range": "120 pés",
+        "range": "36 metros",
         "school": "Conjuração"
     },
     {
@@ -28425,11 +28425,11 @@
         "locations": [
             {
                 "page": 15,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Golpe Sanguessuga",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Necromancia"
     },
     {
@@ -28449,19 +28449,19 @@
         "locations": [
             {
                 "page": 20,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "material": "Um fragmento de alma, que o feitiço consome.",
         "name": "Metamorfose",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Transmutação"
     },
     {
         "casting_time": "Ação",
         "classes": [
             "Clérigo",
-            "Padre"
+            "Sacerdote"
         ],
         "components": [
             "V",
@@ -28474,7 +28474,7 @@
         "locations": [
             {
                 "page": 54,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "material": "Uma pitada de prata em pó",
@@ -28500,11 +28500,11 @@
         "locations": [
             {
                 "page": 65,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Chuva de Fogo",
-        "range": "120 pés",
+        "range": "36 metros",
         "school": "Evocação"
     },
     {
@@ -28524,11 +28524,11 @@
         "locations": [
             {
                 "page": 26,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Regeneração",
-        "range": "120 pés",
+        "range": "36 metros",
         "school": "Abjuração"
     },
     {
@@ -28546,11 +28546,11 @@
         "locations": [
             {
                 "page": 15,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Inverno implacável",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -28569,11 +28569,11 @@
         "locations": [
             {
                 "page": 37,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Picada de Serpente",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Necromancia"
     },
     {
@@ -28592,7 +28592,7 @@
         "locations": [
             {
                 "page": 21,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Ceifador de Almas",
@@ -28617,11 +28617,11 @@
         "locations": [
             {
                 "page": 31,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Sopro dos Éons",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Abjuração"
     },
     {
@@ -28639,11 +28639,11 @@
         "locations": [
             {
                 "page": 19,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Nova do Caos",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -28661,7 +28661,7 @@
         "locations": [
             {
                 "page": 19,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Estrela em colapso",
@@ -28684,11 +28684,11 @@
         "locations": [
             {
                 "page": 49,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Escudo Divino",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Abjuração"
     },
     {
@@ -28708,7 +28708,7 @@
         "locations": [
             {
                 "page": 32,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Tempestade de brasas",
@@ -28719,7 +28719,7 @@
         "casting_time": "Ação",
         "classes": [
             "Clérigo",
-            "Padre"
+            "Sacerdote"
         ],
         "components": [
             "V"
@@ -28731,18 +28731,18 @@
         "locations": [
             {
                 "page": 54,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Santa Nova",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
         "casting_time": "Ação",
         "classes": [
             "Clérigo",
-            "Padre"
+            "Sacerdote"
         ],
         "components": [
             "V",
@@ -28755,7 +28755,7 @@
         "locations": [
             {
                 "page": 55,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "material": "Uma gota de tinta",
@@ -28781,12 +28781,12 @@
         "locations": [
             {
                 "page": 26,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "material": "Uma pitada de poeira estelar",
         "name": "Queda de estrelas",
-        "range": "120 pés",
+        "range": "36 metros",
         "school": "Evocação"
     },
     {
@@ -28806,7 +28806,7 @@
         "locations": [
             {
                 "page": 33,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Dilatação do tempo",
@@ -28830,7 +28830,7 @@
         "locations": [
             {
                 "page": 33,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Revolta",
@@ -28852,11 +28852,11 @@
         "locations": [
             {
                 "page": 14,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Tempestade Óssea",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Abjuração"
     },
     {
@@ -28877,11 +28877,11 @@
         "locations": [
             {
                 "page": 31,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Voo dos Sonhos",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Abjuração"
     },
     {
@@ -28901,7 +28901,7 @@
         "locations": [
             {
                 "page": 37,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Armadilha explosiva",
@@ -28924,7 +28924,7 @@
         "locations": [
             {
                 "page": 26,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Inervar",
@@ -28947,11 +28947,11 @@
         "locations": [
             {
                 "page": 33,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Resgatar",
-        "range": "120 pés",
+        "range": "36 metros",
         "school": "Conjuração"
     },
     {
@@ -28971,7 +28971,7 @@
         "locations": [
             {
                 "page": 33,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Estrela Estilhaçada",
@@ -28993,7 +28993,7 @@
         "locations": [
             {
                 "page": 20,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Sigilo das Correntes",
@@ -29004,7 +29004,7 @@
         "casting_time": "Ação bônus",
         "classes": [
             "Clérigo",
-            "Padre"
+            "Sacerdote"
         ],
         "components": [
             "V"
@@ -29017,11 +29017,11 @@
         "locations": [
             {
                 "page": 55,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Erupção do Vazio",
-        "range": "120 pés",
+        "range": "36 metros",
         "school": "Necromancia"
     },
     {
@@ -29041,18 +29041,18 @@
         "locations": [
             {
                 "page": 31,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Varredura Azure",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
         "casting_time": "Ação",
         "classes": [
             "Mago",
-            "Mago"
+            "Mago (WoW)"
         ],
         "components": [
             "V",
@@ -29065,11 +29065,11 @@
         "locations": [
             {
                 "page": 41,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Combustão",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -29089,11 +29089,11 @@
         "locations": [
             {
                 "page": 27,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Tranqüilidade",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Abjuração"
     },
     {
@@ -29112,11 +29112,11 @@
         "locations": [
             {
                 "page": 32,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Devastação",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Evocação"
     },
     {
@@ -29136,18 +29136,18 @@
         "locations": [
             {
                 "page": 27,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Árvore da Vida",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Transmutação"
     },
     {
         "casting_time": "Ação bônus",
         "classes": [
             "Clérigo",
-            "Padre"
+            "Sacerdote"
         ],
         "components": [
             "V"
@@ -29159,18 +29159,18 @@
         "locations": [
             {
                 "page": 54,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "name": "Apoteose",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Transmutação"
     },
     {
         "casting_time": "Ação",
         "classes": [
             "Mago",
-            "Mago"
+            "Mago (WoW)"
         ],
         "components": [
             "V",
@@ -29185,12 +29185,12 @@
         "locations": [
             {
                 "page": 41,
-                "sourcebook": "UAU"
+                "sourcebook": "WOW"
             }
         ],
         "material": "Um casulo de lagarta",
         "name": "Polimorfo de massa",
-        "range": "Auto",
+        "range": "Pessoal",
         "school": "Transmutação"
     }
 ]

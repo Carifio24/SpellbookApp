@@ -184,7 +184,6 @@ class SpellCodec {
         // Classes
         JSONArray classesArray = json.getJSONArray(CLASSES_KEY);
         for (int i = 0; i < classesArray.length(); i++) {
-            final CasterClass cls = classGetter.apply(classesArray.getString(i));
             b.addClass(classGetter.apply(classesArray.getString(i)));
         }
 
@@ -219,6 +218,10 @@ class SpellCodec {
 
         final List<Spell> spells = new ArrayList<>();
         final SpellBuilder b = useInternal ? new SpellBuilder(context, Locale.US) : new SpellBuilder(context, locale);
+
+        if (jsonArray == null) {
+            return spells;
+        }
 
         try {
             for (int i = 0; i < jsonArray.length(); i++) {
