@@ -27574,5 +27574,1623 @@
         "name": "Zona de Amizade",
         "range": "Pessoal",
         "school": "Encantamento"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Mago",
+            "Mago"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você cria um pulso de energia arcana em uma Emanação de 3 metros (10 pés) originada de você. Cada criatura à sua escolha dentro desta área deve fazer um teste de resistência de Constituição. Em caso de falha, ela sofre 1d8 de dano de Força e sua Velocidade é reduzida em 3 metros (até um mínimo de 0 metros) até o final do seu próximo turno.",
+        "duration": "1 rodada",
+        "id": "1e9bb91c-ae87-4f72-9821-5be50fdf25ed",
+        "level": 0,
+        "locations": [
+            {
+                "page": 78,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Pulso Arcano",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Druida",
+            "Druida (WoW)"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você lança uma esfera de energia em um alvo dentro do alcance. Faça um ataque mágico à distância contra o alvo. Se acertar, o alvo sofre 1d8 de dano elétrico e sua velocidade é reduzida em 3 metros até o final do seu próximo turno.",
+        "duration": "Instantâneo",
+        "id": "5519e8f7-3baf-41fa-8143-c234ae08c15d",
+        "level": 0,
+        "locations": [
+            {
+                "page": 27,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Fúria",
+        "range": "60 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você dispara raios de energia arcana e gélida em até dois alvos dentro do alcance, que estejam a até 9 metros um do outro. Faça um ataque mágico à distância para cada alvo. Se acertar, o alvo sofre 2d6 de dano de Força e sua Velocidade é reduzida em 3 metros até o final do seu próximo turno.",
+        "duration": "1 rodada",
+        "id": "c169d5b0-0bd6-4afc-8dfc-e9b195630f0f",
+        "level": 1,
+        "locations": [
+            {
+                "page": 31,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Ataque Azul",
+        "range": "60 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Cavaleiro da Morte"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você cria correntes de gelo ao redor de uma criatura que você possa ver dentro do alcance. O alvo faz um teste de resistência de Destreza. Em caso de falha, o alvo sofre 1d10 de dano de Frio e sua Velocidade é reduzida à metade até o final do seu próximo turno. Em caso de sucesso, o alvo sofre apenas metade do dano.",
+        "duration": "Instantâneo",
+        "id": "ff0dfa37-baed-44cb-aba0-ece7c4e68eae",
+        "level": 1,
+        "locations": [
+            {
+                "page": 14,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Correntes de Gelo",
+        "range": "30 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você drena a essência de uma criatura dentro do alcance, que faz um teste de resistência de Constituição. Em caso de falha, ela sofre 4d4 de dano de Força e você ganha Pontos de Vida Temporários iguais à metade do dano de Força causado. Em caso de sucesso, ela sofre apenas metade do dano.",
+        "duration": "Instantâneo",
+        "id": "aad910c4-386e-4ccd-af3c-7ac42ebd27e3",
+        "level": 1,
+        "locations": [
+            {
+                "page": 19,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Consumir Alma",
+        "range": "60 pés",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Cavaleiro da Morte"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você canaliza energias rúnicas para prender um inimigo a você. Uma criatura que você possa ver dentro do alcance deve ser bem-sucedida em um teste de resistência de Força ou será puxada diretamente em sua direção para o espaço desocupado mais próximo a até 1,5 metro de você.",
+        "duration": "Instantâneo",
+        "id": "79f997ec-9c61-4b25-b7a3-e3fa71a687f3",
+        "level": 1,
+        "locations": [
+            {
+                "page": 14,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Aperto da Morte",
+        "range": "30 pés",
+        "school": "Abjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Ao invocar o voo dos dragões negros, o poder dracônico irrompe de você. Cada criatura à sua escolha em uma Emanação de 3 metros originada de você é fortalecida até o final do seu próximo turno. Enquanto uma criatura estiver fortalecida, quando ela acertar um alvo com uma jogada de ataque, o ataque causa 1d4 de dano de Força adicional.",
+        "duration": "Instantâneo",
+        "id": "2d62b337-6cb5-4ed5-bdf3-2e90d18c6e56",
+        "level": 1,
+        "locations": [
+            {
+                "page": 32,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Ébano Poderoso",
+        "range": "Auto",
+        "school": "Transmutação"
+    },
+    {
+        "casting_time": "Reação, que você realiza quando faz um teste de D20 com Vantagem ou Desvantagem e tira o mesmo número em ambos os dados.",
+        "classes": [
+            "Bruxo",
+            "Bruxo (WoW)"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Durante a duração do efeito, você é fortalecido pela essência do Vazio, ficando envolto em sombras e assumindo uma aparência azul-escura ou roxa. Enquanto esse efeito durar, você recebe os seguintes benefícios: Calma Sobrenatural. Você automaticamente obtém sucesso em testes de resistência de Constituição para manter a Concentração. Manto Sombrio. Você fica envolto em sombras, tornando seu espaço Levemente Obscurecido. Toque do Vazio. Uma vez em cada um dos seus turnos, você pode causar 1d4 de dano Necrótico extra a uma criatura quando causar dano a ela, ou pode restaurar 1d4 Pontos de Vida extras a uma criatura quando curá-la.",
+        "duration": "1 minuto",
+        "id": "d6bb4aaf-8d9c-4b96-96ae-068567a3f640",
+        "level": 1,
+        "locations": [
+            {
+                "page": 78,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Abraço Entrópico",
+        "range": "Auto",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Uma magia vil ardente envolve você e lhe concede velocidade explosiva. Até o final do seu turno, sua Velocidade aumenta em 9 metros (30 pés), e seu movimento não provoca Ataques de Oportunidade. Quando você se move a menos de 1,5 metro (5 pés) de uma criatura ou objeto que não esteja sendo vestido ou carregado, ele faz um teste de resistência de Destreza, sofrendo 2d6 de dano de Fogo em caso de falha ou metade desse dano em caso de sucesso. Uma criatura ou objeto só pode sofrer esse dano uma vez por turno.",
+        "duration": "Instantâneo",
+        "id": "bc893faa-f935-41f2-9fcf-ee9362da8e2c",
+        "level": 1,
+        "locations": [
+            {
+                "page": 20,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Fel Rush",
+        "range": "Auto",
+        "school": "Transmutação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador",
+            "Patrulheiro"
+        ],
+        "components": [
+            "S"
+        ],
+        "concentration": true,
+        "desc": "Uma armadilha invisível e intangível aparece no chão em um ponto à sua escolha dentro do alcance. Na primeira vez que uma criatura se aproximar a 1,5 metro da armadilha, ela explode em uma rajada de gelo, a magia termina e a criatura que a ativou faz um teste de resistência de Constituição. Se falhar, o alvo fica sob a condição Imobilizado por 1 minuto. Se a criatura sofrer qualquer dano, a condição Imobilizado da armadilha termina.",
+        "duration": "1 minuto",
+        "id": "dd777b9d-b1af-4d40-99d4-5cf11f380a0a",
+        "level": 1,
+        "locations": [
+            {
+                "page": 37,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Armadilha de congelamento",
+        "range": "60 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Mago",
+            "Mago"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você libera uma rajada de gelo, criando uma Emanação de 4,5 metros que se origina de você. Cada criatura à sua escolha na Emanação deve fazer um teste de resistência de Constituição. Em caso de falha, a criatura sofre 2d6 de dano de Frio e fica Imobilizada até o final do seu próximo turno. Em caso de sucesso, a criatura sofre apenas metade do dano.",
+        "duration": "Instantâneo",
+        "id": "2dbb94cc-fd3d-4e83-8b90-1d3d22e1fb3e",
+        "level": 1,
+        "locations": [
+            {
+                "page": 41,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Nova de gelo",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você salta no ar sem provocar Ataques de Oportunidade e aterrissa em um espaço desocupado a até 9 metros de distância. Cada criatura em uma Emanação de 3 metros originada de você faz um teste de resistência de Destreza. Em caso de falha, a criatura sofre 2d6 de dano de Fogo e tem Desvantagem em jogadas de ataque contra criaturas que não sejam você até o início do seu próximo turno. Em caso de sucesso, ela sofre apenas metade do dano.",
+        "duration": "Instantâneo",
+        "id": "2ad55262-0f48-483b-bfff-aa722ba0ab5e",
+        "level": 1,
+        "locations": [
+            {
+                "page": 20,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Golpe Infernal",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Chamas bruxuleantes se lançam em direção a uma criatura à sua escolha dentro do alcance. Escolha uma destas opções: Chamas Curativas. O alvo recupera 2d6 Pontos de Vida. Chamas Incandescentes. Faça uma jogada de ataque à distância contra o alvo. Se acertar, o alvo sofre 2d8 de dano de Fogo.",
+        "duration": "Instantâneo",
+        "id": "539546bf-c998-4e05-be36-05e049a36f5f",
+        "level": 1,
+        "locations": [
+            {
+                "page": 32,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Chama Viva",
+        "range": "60 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Druida",
+            "Druida (WoW)"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Um feixe de luz lunar queima uma criatura que você possa ver dentro do alcance. O alvo faz um teste de resistência de Destreza. Em caso de falha, ele sofre 2d8 de dano radiante, emite Luz Fraca em um raio de 3 metros e não pode se beneficiar da condição Invisível até o final do seu próximo turno. No final do seu próximo turno, ele sofre 1d8 de dano radiante adicional e a magia termina. Em caso de sucesso no teste de resistência, ele sofre apenas metade do dano inicial.",
+        "duration": "1 rodada",
+        "id": "e11dfb52-d8e7-4d18-ab2a-4e199dc1e7ae",
+        "level": 1,
+        "locations": [
+            {
+                "page": 26,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Fogo lunar",
+        "range": "60 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação bônus, que você realiza imediatamente após acertar um alvo com uma arma corpo a corpo ou um ataque desarmado.",
+        "classes": [
+            "Cavaleiro da Morte"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "O alvo sofre 2d8 de dano Necrótico adicional. O dano aumenta em 1d8 se o alvo for um Celestial.",
+        "duration": "Instantâneo",
+        "id": "7028d9b0-4562-41f3-bd6d-aaf85846cbbd",
+        "level": 1,
+        "locations": [
+            {
+                "page": 15,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Golpe Rúnico",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação bônus, que você realiza imediatamente após acertar um alvo com uma arma corpo a corpo ou um ataque desarmado.",
+        "classes": [
+            "Cavaleiro da Morte"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "O alvo sofre 2d6 de dano Necrótico adicional do ataque e deve ser bem-sucedido em um teste de resistência de Constituição ou ficará sob a condição Envenenado até o término da magia. Ao final de cada um de seus turnos, o alvo Envenenado repete o teste de resistência, encerrando a magia sobre si mesmo em caso de sucesso.",
+        "duration": "1 minuto",
+        "id": "4b44dec7-0ad4-4c3b-8d9f-aa6de1079ff5",
+        "level": 1,
+        "locations": [
+            {
+                "page": 15,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Golpe Flagelo",
+        "range": "Auto",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Clérigo",
+            "Padre"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Ao proferir uma palavra de poder do Vazio, você causa dor excruciante a uma criatura dentro do alcance. O alvo realiza um teste de resistência de Sabedoria. Em caso de falha, o alvo sofre dano psíquico igual a 1d10 mais o seu modificador de habilidade de conjuração e fica amaldiçoado pela duração da maldição. Em caso de sucesso, sofre apenas metade do dano. Até o fim da maldição, o alvo sofre 1d10 de dano psíquico no início de cada um de seus turnos. Ele repete o teste de resistência ao final de cada turno, encerrando a maldição em caso de sucesso.",
+        "duration": "1 minuto",
+        "id": "3c17409c-4c90-4239-a98f-c9637b253e55",
+        "level": 1,
+        "locations": [
+            {
+                "page": 55,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Palavra Sombra: Dor",
+        "range": "60 pés",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você cria uma glaive de guerra demoníaca e a arremessa contra uma criatura ou objeto dentro do alcance. Faça um ataque mágico à distância contra o alvo. Se acertar, o alvo sofre 1d8 de dano cortante mais 1d8 de dano de fogo, e a glaive ricocheteia para um alvo diferente à sua escolha a até 9 metros do alvo original. Faça novas jogadas de ataque e dano contra o novo alvo.",
+        "duration": "Instantâneo",
+        "id": "1bff1ac2-9e3b-47e8-9cbe-3a4104346193",
+        "level": 1,
+        "locations": [
+            {
+                "page": 21,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Glaive de arremesso",
+        "range": "60 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Cavaleiro da Morte"
+        ],
+        "components": [
+            "V"
+        ],
+        "concentration": true,
+        "desc": "Durante esse período, seu máximo de Pontos de Vida aumenta em 10. Além disso, sempre que você recuperar Pontos de Vida, você recupera 1d6 Pontos de Vida adicionais.",
+        "duration": "1 minuto",
+        "id": "0d1d51ad-bcde-4d73-bc39-7655c966ce15",
+        "level": 1,
+        "locations": [
+            {
+                "page": 15,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Sangue Vampírico",
+        "range": "Auto",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Paladino",
+            "Paladino (WoW)"
+        ],
+        "components": [
+            "V"
+        ],
+        "concentration": true,
+        "desc": "Você consagra a área em uma Emanação de 4,5 metros que emana de você. Criaturas à sua escolha que iniciarem seu turno na Emanação sofrem 1d8 de dano Radiante. A Emanação é Terreno Difícil para Demônios e Mortos-Vivos.",
+        "duration": "1 minuto",
+        "id": "0b3149ca-bd1b-4c5c-a942-1688223920ad",
+        "level": 2,
+        "locations": [
+            {
+                "page": 49,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Consagração",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Bruxo",
+            "Bruxo (WoW)"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você amaldiçoa uma criatura dentro do alcance com dor excruciante. O alvo faz um teste de resistência de Constituição; o dano da magia começa em 1d4 de dano psíquico. Em caso de falha, o alvo sofre o dano da magia, e o dado de dano da magia aumenta: de 1d4 para 1d6, de 1d6 para 1d8, de 1d8 para 1d10 ou de 1d10 para 1d12 (o máximo). Em caso de sucesso, o alvo sofre o dano da magia e o efeito termina. O alvo repete o teste de resistência ao final de cada um de seus turnos.",
+        "duration": "1 minuto",
+        "id": "ab5b448a-b269-4b85-9ddb-96d5dc7c519e",
+        "level": 2,
+        "locations": [
+            {
+                "page": 64,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Maldição da Agonia",
+        "range": "30 pés",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Cavaleiro da Morte"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "A corrupção se espalha em uma esfera de 6 metros de raio a partir de um ponto no chão que você possa ver dentro do alcance. Cada criatura nessa área faz um teste de resistência de Sabedoria. Em caso de falha, o alvo sofre 2d6 de dano Necrótico e fica amaldiçoado até o final do seu próximo turno. Se você causar dano a um alvo amaldiçoado com uma jogada de ataque, o alvo sofre 1d6 de dano Necrótico adicional. Em caso de sucesso, o alvo sofre apenas metade desse dano.",
+        "duration": "Instantâneo",
+        "id": "3109c26d-3d87-4f29-99cc-ac824c983040",
+        "level": 2,
+        "locations": [
+            {
+                "page": 14,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Morte e Decadência",
+        "range": "60 pés",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você exala uma magia curativa e exuberante. Cada criatura à sua escolha em um cone de 4,5 metros recupera 2d6 pontos de vida.",
+        "duration": "Instantâneo",
+        "id": "8982d348-c750-4c74-98e7-0a053bf4bc24",
+        "level": 2,
+        "locations": [
+            {
+                "page": 31,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Sopro de Sonho",
+        "range": "Auto",
+        "school": "Abjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "O solo em uma esfera de 6 metros de raio, centrada em um ponto dentro do alcance, irrompe em chamas. Cada criatura na esfera faz um teste de resistência de Destreza, sofrendo 3d8 de dano de fogo em caso de falha ou metade desse dano em caso de sucesso. As rachaduras transformam o solo na esfera em terreno difícil até o final do seu próximo turno, momento em que se fecham.",
+        "duration": "Instantâneo",
+        "id": "4dd8d643-8d0b-42b4-901f-7734552ec872",
+        "level": 2,
+        "locations": [
+            {
+                "page": 32,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Erupção",
+        "range": "60 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V"
+        ],
+        "concentration": true,
+        "desc": "Você concentra sua magia em seus olhos. Ao conjurar a magia, e como uma ação mágica em seus turnos subsequentes durante a duração, você pode liberar uma explosão de magia vil. Cada criatura em um cone de 4,5 metros faz um teste de resistência de Destreza, sofrendo 3d6 de dano de Força em caso de falha ou metade desse dano em caso de sucesso.",
+        "duration": "1 minuto",
+        "id": "6d01fdf8-2887-4513-b9d8-12dfac722806",
+        "level": 2,
+        "locations": [
+            {
+                "page": 20,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Raio ocular",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Druida",
+            "Druida (WoW)"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você muda de forma como se tivesse usado Forma Selvagem, mas não gasta um uso de Forma Selvagem. Você fica Invisível até o término da magia. A magia termina antecipadamente imediatamente após você fazer uma jogada de ataque, causar dano, conjurar uma magia ou retornar à sua forma natural.",
+        "duration": "1 minuto",
+        "id": "68e3bdb7-da8e-4422-81ed-5e9efb663794",
+        "level": 2,
+        "locations": [
+            {
+                "page": 26,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Espreita Selvagem",
+        "range": "Auto",
+        "school": "Transmutação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você coloca magicamente um símbolo demoníaco flamejante em uma criatura dentro do alcance, que faz um teste de resistência de Sabedoria. Em caso de falha, a criatura sofre 3d10 de dano de Fogo e é amaldiçoada. Enquanto estiver amaldiçoada, você tem Resistência a todo o dano que ela causar. Em caso de sucesso, ela sofre apenas metade do dano. Uma criatura amaldiçoada repete o teste de resistência ao final de cada um de seus turnos, encerrando a magia em caso de sucesso.",
+        "duration": "1 minuto",
+        "id": "2de4f0ac-331a-463f-b619-ec5557128ae7",
+        "level": 2,
+        "locations": [
+            {
+                "page": 20,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Marca Ardente",
+        "range": "30 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Cavaleiro da Morte"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Empunhando sua arma à sua frente, você libera uma rajada de frio glacial. Cada criatura em um cone de 6 metros (20 pés) deve fazer um teste de resistência de Constituição. Em caso de falha, a criatura sofre 3d8 de dano de Frio e sua Velocidade é reduzida em 3 metros (10 pés) por 1 minuto. Em caso de sucesso, a criatura sofre apenas metade do dano.",
+        "duration": "Instantâneo",
+        "id": "0c1bcd0b-67f4-4ded-af18-5342f53a39af",
+        "level": 2,
+        "locations": [
+            {
+                "page": 14,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Foice de Gelo",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Druida",
+            "Druida (WoW)"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você muda de forma como se tivesse usado Forma Selvagem, mas não gasta um uso de Forma Selvagem. Até o início do seu próximo turno, qualquer criatura que comece seu turno a 1,5 metro de você terá desvantagem em jogadas de ataque contra qualquer criatura que não seja você.",
+        "duration": "1 rodada",
+        "id": "d65f08f0-0033-4627-abc1-756a400418ae",
+        "level": 2,
+        "locations": [
+            {
+                "page": 26,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Rugido de Ursoc",
+        "range": "Auto",
+        "school": "Transmutação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você inscreve um sigilo no ar que então aparece em uma criatura que você possa ver dentro do alcance. O alvo faz um teste de resistência de Constituição, sofrendo 2d8 de dano de Fogo em caso de falha ou metade desse dano em caso de sucesso. Independentemente de o alvo falhar ou não no teste de resistência, ele irradia calor em uma Emanação de 3 metros (10 pés) originada de si mesmo até o final do seu próximo turno. No início do próximo turno do alvo, o alvo e cada criatura na Emanação devem ser bem-sucedidos em um teste de resistência de Constituição ou sofrer 1d8 de dano de Fogo.",
+        "duration": "Instantâneo",
+        "id": "5115af30-096c-4147-b7db-5cd645a423b6",
+        "level": 2,
+        "locations": [
+            {
+                "page": 21,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Sigilo da Chama",
+        "range": "90 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S",
+            "M"
+        ],
+        "concentration": true,
+        "desc": "Escolha uma criatura disposta que você possa ver dentro do alcance. Cinco escamas explosivas se formam no alvo, concedendo-lhe um bônus de +1 na CA durante a duração. Se uma criatura acertar o alvo com um ataque corpo a corpo antes do término da magia, uma escama explode e a criatura atacante sofre 1d8 de dano de Fogo. A magia termina mais cedo se o alvo não tiver escamas explosivas.",
+        "duration": "1 minuto",
+        "id": "42f2ab0d-604f-4625-9cd2-7bf43d60a574",
+        "level": 3,
+        "locations": [
+            {
+                "page": 31,
+                "sourcebook": "UAU"
+            }
+        ],
+        "material": "Uma escama de dragão",
+        "name": "Escamas Bolhosas",
+        "range": "30 pés",
+        "school": "Transmutação"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você se enche de poder vil e espinhos duros e irregulares brotam. Você recebe um bônus de +2 na CA durante a duração do efeito e, quando uma criatura a até 1,5 metro de você o acerta com um ataque corpo a corpo, ela sofre 10 de dano perfurante.",
+        "duration": "1 minuto",
+        "id": "4e6cc572-b002-456c-84e5-9f3c72d5428a",
+        "level": 3,
+        "locations": [
+            {
+                "page": 19,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Espinhos Demoníacos",
+        "range": "Auto",
+        "school": "Transmutação"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "concentration": true,
+        "desc": "Você conjura um bulbo espectral que brota do chão em um espaço desocupado que você possa ver dentro do alcance. O bulbo dura enquanto durar o efeito. Ao final de cada um dos seus turnos, o bulbo emite magia de cura em uma Emanação de 3 metros. Aliados à sua escolha dentro da Emanação recuperam 5 Pontos de Vida. O bulbo desaparece quando restaura um total de 20 Pontos de Vida.",
+        "duration": "1 minuto",
+        "id": "ce806fae-6631-418b-bfac-1514ff3126bf",
+        "level": 3,
+        "locations": [
+            {
+                "page": 32,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Flor de Esmeralda",
+        "range": "60 pés",
+        "school": "Conjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Mago",
+            "Mago"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você arremessa três estilhaços de gelo em um alvo dentro do alcance ou em vários. Faça um ataque mágico à distância para cada estilhaço. Se acertar, o alvo sofre 3d6 de dano de Frio. Se acertar um golpe crítico, o alvo fica imobilizado até o final do seu próximo turno.",
+        "duration": "Instantâneo",
+        "id": "ce630959-84a8-48ce-b663-734176fed00f",
+        "level": 3,
+        "locations": [
+            {
+                "page": 41,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Rajada",
+        "range": "120 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Reação, que você usa quando fica Sangrando ou sofre dano enquanto está Sangrando.",
+        "classes": [
+            "Paladino",
+            "Paladino (WoW)"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você recupera Pontos de Vida iguais a 8d4 mais o seu modificador de habilidade de conjuração. Você tem vantagem na próxima jogada de ataque que fizer antes do final do seu próximo turno.",
+        "duration": "Instantâneo",
+        "id": "d79180f0-c702-4b2f-bae8-955a35d0f593",
+        "level": 3,
+        "locations": [
+            {
+                "page": 49,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Oração Guiada",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Bruxo",
+            "Bruxo (WoW)"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "concentration": true,
+        "desc": "Um meteoro demoníaco parte de você em direção a um ponto escolhido dentro do alcance e então explode. Cada criatura em uma esfera de 6 metros de raio centrada nesse ponto faz um teste de resistência de Destreza, sofrendo 2d8 de dano de Fogo mais 2d8 de dano Necrótico em caso de falha, ou metade desse dano em caso de sucesso. Espíritos demoníacos semelhantes a diabinhos vils flutuam pela esfera durante a duração do efeito. Uma criatura que entra na esfera ou termina seu turno lá faz um teste de resistência de Destreza, sofrendo 1d8 de dano de Fogo mais 1d8 de dano Necrótico em caso de falha, ou metade desse dano em caso de sucesso. Uma criatura só pode ser afetada por esta magia uma vez por turno.",
+        "duration": "1 minuto",
+        "id": "dc65298e-d093-45b6-b6ac-d6cd026ee851",
+        "level": 3,
+        "locations": [
+            {
+                "page": 65,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Mão de Gul&#39;dan",
+        "range": "120 pés",
+        "school": "Conjuração"
+    },
+    {
+        "casting_time": "Ação bônus, que você realiza imediatamente após acertar um alvo com uma arma corpo a corpo ou um ataque desarmado.",
+        "classes": [
+            "Cavaleiro da Morte"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "O alvo atingido pelo golpe sofre 3d8 de dano Necrótico adicional do ataque, e você recupera 3d4 Pontos de Vida.",
+        "duration": "Instantâneo",
+        "id": "e9f024a7-1c36-4a2f-9525-47c966de2a5a",
+        "level": 3,
+        "locations": [
+            {
+                "page": 15,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Golpe Sanguessuga",
+        "range": "Auto",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V",
+            "S",
+            "M"
+        ],
+        "desc": "Pronunciando um encantamento, você usa magia vil ou do Vazio para se transformar, assumindo características demoníacas. Você recebe um dos seguintes benefícios à sua escolha até o término da magia: Devorador. Quando você rolar o dano de uma magia, arma ou habilidade que cause dano de Força, você pode considerar qualquer 1 ou 2 em um dado de dano como 3. Devastação. Sempre que você acertar uma criatura com uma jogada de ataque usando uma arma corpo a corpo, o alvo sofre 1d6 de dano de Fogo adicional. Vingança. Você recebe um bônus de +2 na CA, e seu máximo de Pontos de Vida e seus Pontos de Vida atuais aumentam em 5 durante a duração da magia.",
+        "duration": "1 minuto",
+        "id": "cb4e8931-5436-44c8-a252-ea7be5e79bad",
+        "level": 3,
+        "locations": [
+            {
+                "page": 20,
+                "sourcebook": "UAU"
+            }
+        ],
+        "material": "Um fragmento de alma, que o feitiço consome.",
+        "name": "Metamorfose",
+        "range": "Auto",
+        "school": "Transmutação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Clérigo",
+            "Padre"
+        ],
+        "components": [
+            "V",
+            "M"
+        ],
+        "desc": "Você coloca uma proteção sagrada em uma criatura voluntária dentro do alcance. Na próxima vez que essa criatura sofrer dano, a proteção se ativa e a criatura recupera Pontos de Vida iguais a 1d8 mais o seu modificador de habilidade de conjuração. A proteção então salta para outro aliado à sua escolha a até 9 metros da criatura protegida, com o mesmo efeito. Se nenhum aliado estiver dentro do alcance, a magia termina, e termina após a proteção ter curado cinco vezes.",
+        "duration": "1 minuto",
+        "id": "ec1bf1a3-f401-4871-931e-6f6c5b19901d",
+        "level": 3,
+        "locations": [
+            {
+                "page": 54,
+                "sourcebook": "UAU"
+            }
+        ],
+        "material": "Uma pitada de prata em pó",
+        "name": "Oração de Cura",
+        "range": "60 pés",
+        "school": "Abjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Bruxo",
+            "Bruxo (WoW)"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "concentration": true,
+        "desc": "Uma chuva de fogo infernal cai em um cilindro de 6 metros de raio e 12 metros de altura, centrado em um ponto dentro do alcance. Até o término da magia, você pode usar uma ação mágica em turnos posteriores para mover o cilindro em até 18 metros. Quando o cilindro aparece, cada criatura dentro dele faz um teste de resistência de Destreza, sofrendo 3d8 de dano de Fogo em caso de falha ou metade desse dano em caso de sucesso. Uma criatura também faz esse teste quando a área da magia se move para o seu espaço e quando ela entra na área da magia ou termina seu turno lá. Uma criatura só pode fazer esse teste uma vez por turno. Você tem vantagem em jogadas de ataque mágico contra uma criatura dentro do cilindro e causa 1d6 de dano Necrótico extra ao alvo se acertar.",
+        "duration": "1 minuto",
+        "id": "325083f8-810a-4c9f-8647-5303133ed4b6",
+        "level": 3,
+        "locations": [
+            {
+                "page": 65,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Chuva de Fogo",
+        "range": "120 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Druida",
+            "Druida (WoW)"
+        ],
+        "components": [
+            "V"
+        ],
+        "concentration": true,
+        "desc": "Uma criatura que você possa ver dentro do alcance recupera 3d8 Pontos de Vida. Durante a duração, o alvo recupera 1d8 Pontos de Vida no início de cada um dos seus turnos. A magia termina antecipadamente ao restaurar pelo menos 24 Pontos de Vida.",
+        "duration": "1 minuto",
+        "id": "a82bdd83-d7b2-4a22-8b1c-71c23898e978",
+        "level": 3,
+        "locations": [
+            {
+                "page": 26,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Regeneração",
+        "range": "120 pés",
+        "school": "Abjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Cavaleiro da Morte"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você drena o calor das criaturas próximas. Cada criatura à sua escolha em uma Emanação de 9 metros (30 pés) originada de você deve fazer um teste de resistência de Constituição, sofrendo 6d6 de dano de Frio em caso de falha ou metade desse dano em caso de sucesso. Independentemente de a criatura ser bem-sucedida ou não no teste de resistência, sua Velocidade é reduzida para 3 metros (10 pés) até o final do seu próximo turno, pois o gelo persistente dificulta seu movimento.",
+        "duration": "Instantâneo",
+        "id": "eb3ec30f-b360-4b4a-afc6-4f4bf55cf911",
+        "level": 3,
+        "locations": [
+            {
+                "page": 15,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Inverno implacável",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação bônus, que você realiza imediatamente após acertar uma criatura com uma arma.",
+        "classes": [
+            "Caçador",
+            "Patrulheiro"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "O alvo sofre 4d6 de dano de veneno adicional do ataque e permanece sob a condição Envenenado até o término da magia. Ao final de cada um de seus turnos, o alvo Envenenado realiza um teste de resistência de Constituição. Em caso de falha, a criatura sofre 2d6 de dano de veneno. Em caso de sucesso, a magia termina.",
+        "duration": "1 minuto",
+        "id": "21a74d60-1a5f-44ec-be4d-17bdd5060486",
+        "level": 3,
+        "locations": [
+            {
+                "page": 37,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Picada de Serpente",
+        "range": "Auto",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você abre um buraco no tecido da realidade, enviando um raio de matéria cósmica em direção a uma criatura dentro do alcance. Faça um ataque mágico à distância contra o alvo, que não recebe nenhum benefício de Meia Cobertura ou Três Quartos de Cobertura. Se acertar, você causa 6d6 de dano de Força. Se você rolar um 6 em um d6 para esta magia, você pode rolar outro d6 e adicioná-lo ao dano. Ao conjurar esta magia, o número máximo desses d6 que você pode adicionar ao dano da magia é igual ao seu modificador de habilidade de conjuração.",
+        "duration": "Instantâneo",
+        "id": "bdf6ec13-bf34-458f-bf5a-5fd4afd217ae",
+        "level": 3,
+        "locations": [
+            {
+                "page": 21,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Ceifador de Almas",
+        "range": "60 pés",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "concentration": true,
+        "desc": "Você se alimenta da magia do voo dos dragões de bronze. Durante esse período, você recebe os seguintes benefícios: Ferimentos Temporais. Quando você se move a 1,5 metro de uma criatura, você pode amaldiçoá-la até o início do seu próximo turno. Enquanto uma criatura estiver amaldiçoada, na próxima vez que ela sofrer dano, ela sofrerá 1d10 de dano de Força adicional, e a maldição termina. Uma criatura só pode ser amaldiçoada dessa forma uma vez por turno. Asas. Você desenvolve asas espectrais em suas costas, caso ainda não as possua. Você tem uma Velocidade de Voo de 18 metros e pode pairar. Além disso, seu movimento não provoca Ataques de Oportunidade.",
+        "duration": "1 minuto",
+        "id": "93dc0d53-4c4d-4e68-b711-5c5b868f7007",
+        "level": 4,
+        "locations": [
+            {
+                "page": 31,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Sopro dos Éons",
+        "range": "Auto",
+        "school": "Abjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Energia do Caos irrompe em uma Emanação de 6 metros que se origina de você. Cada criatura à sua escolha na Emanação sofre 2d6 de dano de Força e deve ser bem-sucedida em um teste de resistência de Sabedoria ou ficará Atordoada até o final do seu próximo turno.",
+        "duration": "Instantâneo",
+        "id": "ebc96d92-69ff-4aa3-a138-a5409212616a",
+        "level": 4,
+        "locations": [
+            {
+                "page": 19,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Nova do Caos",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você canaliza energia do Vazio em uma explosão cataclísmica que preenche uma esfera de 6 metros de raio centrada em um ponto que você possa ver dentro do alcance. Cada criatura à sua escolha dentro da esfera faz um teste de resistência de Constituição, sofrendo 4d12 de dano de Força em caso de falha ou metade desse dano em caso de sucesso.",
+        "duration": "Instantâneo",
+        "id": "aa48a12d-dcec-4c89-b66a-34adc9919b78",
+        "level": 4,
+        "locations": [
+            {
+                "page": 19,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Estrela em colapso",
+        "range": "60 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Reação, que você usa quando sofre dano.",
+        "classes": [
+            "Paladino",
+            "Paladino (WoW)"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você possui imunidade a todos os danos até o início do seu próximo turno, incluindo o dano que desencadeou a imunidade. Durante esse período, sua Velocidade não pode ser reduzida, quaisquer reduções de Velocidade em andamento são suspensas e nenhum efeito pode movê-lo contra a sua vontade.",
+        "duration": "1 rodada",
+        "id": "7f889d87-7ed4-4432-8312-d6dd7f7a48d9",
+        "level": 4,
+        "locations": [
+            {
+                "page": 49,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Escudo Divino",
+        "range": "Auto",
+        "school": "Abjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Brasas incandescentes preenchem uma esfera de 6 metros de raio centrada em um ponto escolhido dentro do alcance. Cada criatura na esfera faz um teste de resistência de Constituição, sofrendo 6d8 de dano de fogo em caso de falha ou metade desse dano em caso de sucesso. Criaturas e objetos inflamáveis na esfera que não estejam sendo usados ou carregados começam a queimar, sofrendo 1d8 de dano de fogo no início de cada um de seus turnos em vez do dano de queimadura normal.",
+        "duration": "Instantâneo",
+        "id": "a8bbaf45-ded6-49be-8eae-81eb4a752b21",
+        "level": 4,
+        "locations": [
+            {
+                "page": 32,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Tempestade de brasas",
+        "range": "60 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Clérigo",
+            "Padre"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Uma explosão de luz sagrada envolve você em uma Emanação de 9 metros, ferindo seus inimigos e curando seus aliados. Cada criatura à sua escolha na Emanação faz um teste de resistência de Constituição, sofrendo 5d6 de dano Radiante em caso de falha ou metade desse dano em caso de sucesso. Cada outra criatura na Emanação recupera 3d6 Pontos de Vida.",
+        "duration": "Instantâneo",
+        "id": "6a9aa0ae-a2c9-4af0-9d0f-143c1217a083",
+        "level": 4,
+        "locations": [
+            {
+                "page": 54,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Santa Nova",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Clérigo",
+            "Padre"
+        ],
+        "components": [
+            "V",
+            "M"
+        ],
+        "desc": "Uma criatura dentro do alcance é dominada por visões mentais do Vazio e faz um teste de resistência de Sabedoria. Em caso de falha, o alvo sofre 2d10 de dano psíquico e fica amedrontado por 1 minuto. Uma criatura amedrontada também fica atordoada até o final do seu próximo turno. Ao final de cada um de seus turnos, o alvo repete o teste de resistência, encerrando o efeito sobre si mesmo em caso de sucesso. Em caso de sucesso, a criatura sofre apenas metade do dano.",
+        "duration": "Instantâneo",
+        "id": "e2fa65f4-d4ef-42bb-b976-917cd687de25",
+        "level": 4,
+        "locations": [
+            {
+                "page": 55,
+                "sourcebook": "UAU"
+            }
+        ],
+        "material": "Uma gota de tinta",
+        "name": "Terror Psíquico",
+        "range": "30 pés",
+        "school": "Encantamento"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Druida",
+            "Druida (WoW)"
+        ],
+        "components": [
+            "V",
+            "S",
+            "M"
+        ],
+        "desc": "Você invoca estrelas cadentes sobre criaturas em um Cilindro de 9 metros de raio e 12 metros de altura dentro do alcance. Cada criatura no Cilindro faz um teste de resistência de Destreza, sofrendo 7d8 de dano Radiante em caso de falha ou metade desse dano em caso de sucesso. Até o início do seu próximo turno, uma criatura que entra no Cilindro pela primeira vez em um turno ou termina seu turno lá sofre dano Radiante igual ao seu nível de Druida. Uma criatura sofre esse dano apenas uma vez por turno.",
+        "duration": "1 rodada",
+        "id": "506e24f9-489a-4b82-b5d5-51d418048ed1",
+        "level": 4,
+        "locations": [
+            {
+                "page": 26,
+                "sourcebook": "UAU"
+            }
+        ],
+        "material": "Uma pitada de poeira estelar",
+        "name": "Queda de estrelas",
+        "range": "120 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Reação, que você realiza em resposta a você ou a uma criatura que você possa ver a até 18 metros de você sofrer dano.",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "O alvo reduz o dano recebido em 4d8. Ao final de cada turno do alvo, ele perde 1d8 Pontos de Vida até acumular um total de 4d8 Pontos de Vida (role esses 4d8 separadamente da redução de dano).",
+        "duration": "Instantâneo",
+        "id": "f2eb8c2d-9227-4f1a-87b9-03ba1834ca67",
+        "level": 4,
+        "locations": [
+            {
+                "page": 33,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Dilatação do tempo",
+        "range": "60 pés",
+        "school": "Abjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Pedras em chamas irrompem, preenchendo um cilindro de 6 metros de raio e 3 metros de altura, originado em um ponto no chão que você possa ver dentro do alcance. Cada criatura no cilindro faz um teste de resistência de Destreza. Em caso de falha, a criatura sofre 1d12 de dano de concussão mais 3d8 de dano de fogo e é empurrada verticalmente para o topo do cilindro, de onde cai. Em caso de sucesso, a criatura sofre apenas metade do dano. As pedras fumegantes transformam o chão dentro do cilindro em Terreno Difícil até o final do seu próximo turno.",
+        "duration": "Instantâneo",
+        "id": "1a274cf9-82ec-4dc3-b993-cee1b0f3756d",
+        "level": 4,
+        "locations": [
+            {
+                "page": 33,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Revolta",
+        "range": "90 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Cavaleiro da Morte"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você conjura um turbilhão de ossos e sangue ao seu redor. Você recupera 4d6 pontos de vida, e cada criatura em uma emanação de 3 metros originada de você faz um teste de resistência de Constituição. Um alvo sofre 4d8 de dano necrótico em caso de falha no teste ou metade desse dano em caso de sucesso.",
+        "duration": "Instantâneo",
+        "id": "e2f569e3-2451-43c5-8061-335fe4236249",
+        "level": 5,
+        "locations": [
+            {
+                "page": 14,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Tempestade Óssea",
+        "range": "Auto",
+        "school": "Abjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "concentration": true,
+        "desc": "Você se alimenta da magia do voo dos dragões verdes. Durante a duração, você recebe os seguintes benefícios: Presença Curativa. Quando você se move a 1,5 metro de uma criatura, você pode restaurar 5d4 Pontos de Vida para ela. Uma criatura só pode recuperar esses Pontos de Vida uma vez por turno. Asas. Você desenvolve asas espectrais nas costas, caso ainda não as possua. Você tem uma Velocidade de Voo de 18 metros e pode pairar. Além disso, seu movimento não provoca Ataques de Oportunidade.",
+        "duration": "1 minuto",
+        "id": "ecd9f249-6bc9-4a24-bf07-8adc27f068ab",
+        "level": 5,
+        "locations": [
+            {
+                "page": 31,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Voo dos Sonhos",
+        "range": "Auto",
+        "school": "Abjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador",
+            "Patrulheiro"
+        ],
+        "components": [
+            "S"
+        ],
+        "concentration": true,
+        "desc": "Uma armadilha invisível e intangível aparece no chão em um ponto à sua escolha dentro do alcance. Na primeira vez que uma criatura se aproximar a 1,5 metro da armadilha, ela explode em uma rajada de fogo que preenche uma esfera de 6 metros de raio centrada na armadilha. A magia termina e cada criatura dentro da esfera faz um teste de resistência de Destreza. Em caso de falha, a criatura sofre 8d6 de dano de fogo e, se for Enorme ou menor, é empurrada 6 metros em linha reta para longe da localização da armadilha.",
+        "duration": "1 minuto",
+        "id": "70ac87a4-3f89-4887-aa28-20cb7f430475",
+        "level": 5,
+        "locations": [
+            {
+                "page": 37,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Armadilha explosiva",
+        "range": "60 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Druida",
+            "Druida (WoW)"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Uma criatura à sua escolha dentro do alcance ganha um espaço de magia de 4º nível. O espaço de magia desaparece após ser gasto ou após o alvo terminar um Descanso Longo. Ele pode usar este espaço de magia para conjurar qualquer magia que tenha preparado. Além disso, você recupera um uso gasto de Forma Selvagem.",
+        "duration": "Instantâneo",
+        "id": "a923bd84-dfff-482b-a535-9a92309eb39f",
+        "level": 5,
+        "locations": [
+            {
+                "page": 26,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Inervar",
+        "range": "30 pés",
+        "school": "Transmutação"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você se teletransporta para um espaço desocupado que possa ver dentro do alcance. Uma criatura disposta a se teletransportar, a até 18 metros do espaço de onde você saiu, também se teletransporta para um espaço desocupado a até 1,5 metro do seu espaço de destino.",
+        "duration": "Instantâneo",
+        "id": "b064449f-316e-4906-b706-548a90d4bc91",
+        "level": 5,
+        "locations": [
+            {
+                "page": 33,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Resgatar",
+        "range": "120 pés",
+        "school": "Conjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você exala um raio de poder concentrado em uma criatura dentro do alcance. Faça um ataque mágico à distância contra o alvo. Se acertar, o alvo sofre 10d8 de dano de Força e recebe uma penalidade de -2 na CA até o início do seu próximo turno, pois o gelo aderente torna a parte externa do alvo quebradiça.",
+        "duration": "Instantâneo",
+        "id": "b81c392e-2606-4da7-b2fe-4f00f53606c0",
+        "level": 5,
+        "locations": [
+            {
+                "page": 33,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Estrela Estilhaçada",
+        "range": "90 pés",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Caçador de Demônios"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Um sigilo aparece em um ponto no chão que você possa ver dentro do alcance, e então irrompe em uma esfera de 6 metros de raio. Cada criatura na esfera faz um teste de resistência de Destreza. Em caso de falha, a criatura sofre 5d6 de dano de Força, é puxada até 3 metros em linha reta em direção ao sigilo e fica imobilizada até o final do seu próximo turno. Em caso de sucesso, a criatura sofre metade do dano e sua velocidade é reduzida em 3 metros até o final do seu próximo turno.",
+        "duration": "1 rodada",
+        "id": "6c7c2a21-ee94-42f3-9ddf-0ad2bdf21949",
+        "level": 5,
+        "locations": [
+            {
+                "page": 20,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Sigilo das Correntes",
+        "range": "90 pés",
+        "school": "Conjuração"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Clérigo",
+            "Padre"
+        ],
+        "components": [
+            "V"
+        ],
+        "concentration": true,
+        "desc": "A energia do Vazio Sombrio irrompe em uma Esfera de 6 metros de raio centrada em um ponto à sua escolha dentro do alcance. Cada criatura na Esfera faz um teste de resistência de Constituição, sofrendo 5d6 de dano Necrótico em caso de falha ou metade desse dano em caso de sucesso. Ao mesmo tempo, você assume uma forma de Vazio que lhe concede os seguintes benefícios durante a duração: Raio do Vazio. Como uma Ação Bônus no seu turno, você pode lançar um raio de energia do Vazio em uma criatura a até 18 metros de você. Faça um ataque mágico à distância; se acertar, o alvo sofre dano Necrótico igual a 2d6 mais o seu modificador de habilidade de conjuração. Furtividade do Vazio. Enquanto estiver em uma área de Penumbra ou Escuridão, você possui a condição Invisível.",
+        "duration": "1 minuto",
+        "id": "4a37a9f9-b773-4a05-8b0f-50e089894bc7",
+        "level": 5,
+        "locations": [
+            {
+                "page": 55,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Erupção do Vazio",
+        "range": "120 pés",
+        "school": "Necromancia"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Magia pura emana de você em uma Emanação de 9 metros. Criaturas à sua escolha dentro da Emanação devem fazer um teste de resistência de Constituição. Em caso de falha, a criatura sofre 7d8 de dano de Força e sua Velocidade é reduzida em 6 metros durante a duração do efeito. Em caso de sucesso, o alvo sofre apenas metade do dano.",
+        "duration": "1 minuto",
+        "id": "e61c1444-14e6-45b1-9eba-378b2696c48c",
+        "level": 6,
+        "locations": [
+            {
+                "page": 31,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Varredura Azure",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Mago",
+            "Mago"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você se envolve em chamas durante toda a duração, emitindo Luz Brilhante em um raio de 6 metros e Luz Fraca por mais 3 metros. Essas chamas lhe concedem Imunidade a dano de Fogo. Enquanto durarem, você tem Vantagem em jogadas de ataque com magia. Ao final de cada um dos seus turnos, cada criatura à sua escolha em uma Emanação de 1,5 metro originada de você sofre 3d8 de dano de Fogo.",
+        "duration": "1 minuto",
+        "id": "f2165762-21f6-47d0-a243-2395061c854b",
+        "level": 6,
+        "locations": [
+            {
+                "page": 41,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Combustão",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Druida",
+            "Druida (WoW)"
+        ],
+        "components": [
+            "V"
+        ],
+        "concentration": true,
+        "desc": "O poder da natureza flui ao seu redor em uma Emanação de 18 metros durante toda a duração. Criaturas à sua escolha na Emanação têm Resistência a dano de Concussão, Perfuração e Corte. Como uma Ação Bônus, você pode fazer com que cada aliado na Emanação recupere Pontos de Vida iguais a 2d8 mais o seu modificador de habilidade de conjuração.",
+        "duration": "1 minuto",
+        "id": "8cef8770-55d3-4d4d-82e3-d06d613cdea8",
+        "level": 6,
+        "locations": [
+            {
+                "page": 27,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Tranqüilidade",
+        "range": "Auto",
+        "school": "Abjuração"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Evocador",
+            "Feiticeiro"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você inspira profundamente e cospe brasas incandescentes ao longo de uma linha de 36 metros de comprimento por 3 metros de largura, que se origina de você na direção que você escolher. Cada criatura na linha faz um teste de resistência de Destreza, sofrendo 12d6 de dano de Fogo em caso de falha ou metade desse dano em caso de sucesso. Em seguida, você se teletransporta para um espaço desocupado a até 1,5 metro da extremidade da linha.",
+        "duration": "Instantâneo",
+        "id": "b687618d-51c1-47e8-aa62-3dab33f24eeb",
+        "level": 7,
+        "locations": [
+            {
+                "page": 32,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Devastação",
+        "range": "Auto",
+        "school": "Evocação"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Druida",
+            "Druida (WoW)"
+        ],
+        "components": [
+            "V",
+            "S"
+        ],
+        "desc": "Você se transforma em uma Árvore da Vida que se assemelha a um treant. Nessa forma, você ganha os seguintes benefícios: Forma de Árvore. Você se torna Grande. Sua Velocidade passa a ser de 3 metros e não pode ser reduzida, e Terreno Difícil não lhe custa movimento extra. Pele de Casca. Você recebe um bônus de +2 na Classe de Armadura e 10 Pontos de Vida Temporários. Imunidade a Condições. Você ganha Imunidade às condições Paralisado e Imobilizado. Você não pode ser transformado contra a sua vontade. Fonte da Vida. Quando uma magia que você conjura com um espaço de magia restaura Pontos de Vida a uma criatura, essa criatura recupera 1d8 Pontos de Vida adicionais no turno em que você conjura a magia. Magias Aprimoradas. A CD de resistência das suas magias de Druida aumenta em 1, e você tem Vantagem nas jogadas de ataque das magias de Druida que você conjura.",
+        "duration": "1 minuto",
+        "id": "7ca51984-d979-49af-875c-12858c2c4468",
+        "level": 8,
+        "locations": [
+            {
+                "page": 27,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Árvore da Vida",
+        "range": "Auto",
+        "school": "Transmutação"
+    },
+    {
+        "casting_time": "Ação bônus",
+        "classes": [
+            "Clérigo",
+            "Padre"
+        ],
+        "components": [
+            "V"
+        ],
+        "desc": "Você se transforma em uma forma espectral angelical que lhe concede os seguintes benefícios: Asas Angélicas. Você possui uma Velocidade de Voo de 27 metros. Forma Espectral. Você possui Resistência a dano de Concussão, Perfuração, Radiante e Corte. Empoderamento Sagrado. Sempre que você conjurar uma magia usando um espaço de magia que restaure Pontos de Vida a uma ou mais criaturas ou cause dano Radiante, determine os efeitos da magia como se você tivesse usado um espaço de magia 2 níveis acima do espaço de magia usado para conjurá-la (máximo de nível 9).",
+        "duration": "1 minuto",
+        "id": "c77a2352-9d5b-4003-ade5-8ef336d00d8e",
+        "level": 9,
+        "locations": [
+            {
+                "page": 54,
+                "sourcebook": "UAU"
+            }
+        ],
+        "name": "Apoteose",
+        "range": "Auto",
+        "school": "Transmutação"
+    },
+    {
+        "casting_time": "Ação",
+        "classes": [
+            "Mago",
+            "Mago"
+        ],
+        "components": [
+            "V",
+            "S",
+            "M"
+        ],
+        "concentration": true,
+        "desc": "Você tenta transformar qualquer número de criaturas em uma Emanação de 9 metros (30 pés) originada de você em Bestas idênticas. Cada criatura na Emanação deve ser bem-sucedida em um teste de resistência de Sabedoria ou se transformará em uma Besta durante a duração do efeito. Uma criatura que não seja uma Besta, um Gigante, um Humanoide ou uma Monstruosidade automaticamente obtém sucesso em seu teste de resistência. A nova forma pode ser qualquer Besta que você escolher com um Nível de Desafio 0 (Recomenda-se Cabra). As estatísticas de jogo de cada alvo são substituídas pela ficha de estatísticas da Besta escolhida, mas o alvo mantém seu alinhamento, personalidade, tipo de criatura, Pontos de Vida e Dados de Pontos de Vida. Cada alvo ganha um número de Pontos de Vida Temporários igual aos Pontos de Vida da forma Bestial. A magia termina antecipadamente para o alvo se ele não tiver mais Pontos de Vida Temporários. Os alvos têm suas ações limitadas pela anatomia de sua nova forma e não podem falar ou conjurar magias. Os equipamentos de cada alvo se fundem à nova forma. A criatura não pode usar ou se beneficiar de qualquer outra forma desse equipamento.",
+        "duration": "1 hora",
+        "id": "aa109083-3cf6-4648-ac69-4c69eac3a829",
+        "level": 9,
+        "locations": [
+            {
+                "page": 41,
+                "sourcebook": "UAU"
+            }
+        ],
+        "material": "Um casulo de lagarta",
+        "name": "Polimorfo de massa",
+        "range": "Auto",
+        "school": "Transmutação"
     }
 ]
