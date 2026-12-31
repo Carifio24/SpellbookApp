@@ -208,9 +208,10 @@ public class InstrumentTest {
                     AndroidTestUtils.assertCollectionsSameUnordered(shouldBeVisibleSchools, sortFilterStatus.getVisibleSchools(true));
                     assertEquals(0, sortFilterStatus.getVisibleSchools(false).size());
 
-                    final Collection<CasterClass> shouldBeVisibleClasses = Arrays.asList(CasterClass.values());
+                    final Collection<CasterClass> shouldBeVisibleClasses = Arrays.asList(CasterClass.coreClasses());
+                    final Collection<CasterClass> shouldBeHiddenClasses = SpellbookUtils.complement(shouldBeVisibleClasses, CasterClass.values());
                     AndroidTestUtils.assertCollectionsSameUnordered(shouldBeVisibleClasses, sortFilterStatus.getVisibleClasses(true));
-                    assertTrue(sortFilterStatus.getVisibleClasses(false).isEmpty());
+                    AndroidTestUtils.assertCollectionsSameUnordered(shouldBeHiddenClasses, sortFilterStatus.getVisibleClasses(false));
 
                     assertEquals(TimeUnit.SECOND, sortFilterStatus.getMinUnit(CastingTime.CastingTimeType.class));
                     assertEquals(0, sortFilterStatus.getMinValue(CastingTime.CastingTimeType.class));
@@ -307,10 +308,11 @@ public class InstrumentTest {
                final SpellbookViewModel viewModel = new ViewModelProvider(activity).get(SpellbookViewModel.class);
                final List<Spell> spells = viewModel.getAllSpells();
                final Function<Source, Long> countForSource = (source) -> spells.stream().filter(spell -> spell.inSourcebook(source)).count();
-               assertEquals(974, spells.size());
+               assertEquals(1043, spells.size());
                assertEquals(361, countForSource.apply(Source.PLAYERS_HANDBOOK).longValue());
                assertEquals(391, countForSource.apply(Source.PLAYERS_HANDBOOK_2024).longValue());
                assertEquals(95, countForSource.apply(Source.XANATHARS_GTE).longValue());
+               assertEquals(69, countForSource.apply(Source.WORLD_OF_WARCRAFT).longValue());
                assertEquals(21, countForSource.apply(Source.TASHAS_COE).longValue());
                assertEquals(4, countForSource.apply(Source.SWORD_COAST_AG).longValue());
                assertEquals(7, countForSource.apply(Source.ACQUISITIONS_INC).longValue());
@@ -341,10 +343,11 @@ public class InstrumentTest {
                 viewModel.updateSpellsForLocale(ptLocale);
                 final List<Spell> spells = viewModel.getAllSpells();
                 final Function<Source, Long> countForSource = (source) -> spells.stream().filter(spell -> spell.inSourcebook(source)).count();
-                assertEquals(974, spells.size());
+                assertEquals(1043, spells.size());
                 assertEquals(361, countForSource.apply(Source.PLAYERS_HANDBOOK).longValue());
                 assertEquals(391, countForSource.apply(Source.PLAYERS_HANDBOOK_2024).longValue());
                 assertEquals(95, countForSource.apply(Source.XANATHARS_GTE).longValue());
+                assertEquals(69, countForSource.apply(Source.WORLD_OF_WARCRAFT).longValue());
                 assertEquals(21, countForSource.apply(Source.TASHAS_COE).longValue());
                 assertEquals(4, countForSource.apply(Source.SWORD_COAST_AG).longValue());
                 assertEquals(7, countForSource.apply(Source.ACQUISITIONS_INC).longValue());
