@@ -374,6 +374,17 @@
     <string name="warlock">Warlock</string>
     <string name="wizard">Wizard</string>
 
+    <!-- WoW classes -->
+    <string name="death_knight">Death Knight</string>
+    <string name="demon_hunter">Demon Hunter</string>
+    <string name="druid_wow">Druid (WoW)</string>
+    <string name="evoker">Evoker</string>
+    <string name="hunter">Hunter</string>
+    <string name="mage">Mage</string>
+    <string name="paladin_wow">Paladin (WoW)</string>
+    <string name="priest">Priest</string>
+    <string name="warlock_wow">Warlock (WoW)</string>
+
     <!-- Type names -->
     <string name="special">Special</string>
 
@@ -428,6 +439,7 @@
     <string name="frhof_name">Forgotten Realms: Heroes of Faerûn</string>
     <string name="efa_name">Eberron: Forge of the Artificer</string>
     <string name="au_name">Arcana Unleashed</string>
+    <string name="wow_name">World of Warcraft</string>
 
     <!-- Sourcebook codes -->
     <string name="phb_code">PHB14</string>
@@ -449,6 +461,7 @@
     <string name="frhof_code">FRHF</string>
     <string name="efa_code">EFA</string>
     <string name="au_code">AU</string>
+    <string name="wow_code">WOW</string>
 
     <!-- Sort field names (that weren't already used elsewhere) -->
     <string name="name">Name</string>
@@ -608,6 +621,8 @@
     <string name="export_all_title">Export All Content</string>
     <string name="import_content_title">Import Content</string>
     <string name="theme">Theme</string>
+    <string name="content_preferences">Content preferences</string>
+    <string name="show_wow_classes_title">Show WoW classes</string>
 
     <!-- Locations -->
     <string name="spell_lists_location">Spell lists location</string>
@@ -638,6 +653,9 @@
 
     <!-- Content descriptions -->
     <string name="book_background_description">Book background image</string>
+
+    <!-- Show WoW classes -->
+    <string name="show_wow_classes_key" translatable="false">show_wow_classes</string>
 
     <!-- Language-chooser format strings -->
     <string name="spells_filename_language" translatable="false">Spells_%1$s.json</string>

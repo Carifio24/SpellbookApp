@@ -222,6 +222,10 @@ class SpellCodec {
         final List<Spell> spells = new ArrayList<>();
         final SpellBuilder b = useInternal ? new SpellBuilder(context, Locale.US) : new SpellBuilder(context, locale);
 
+        if (jsonArray == null) {
+            return spells;
+        }
+
         try {
             for (int i = 0; i < jsonArray.length(); i++) {
                 final Spell nextSpell = parseSpell(jsonArray.getJSONObject(i), b, useInternal);

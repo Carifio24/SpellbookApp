@@ -1167,4 +1167,375 @@
         perder seu grimório anterior em um acidente.
     </string>
 
+    <string name="death_knight_spellcasting_info">
+        Você aprendeu a conjurar magias por meio de oração e meditação.
+        Consulte o capítulo 7 para as regras sobre a conjuração de magias. As informações
+        abaixo detalham como aplicar essas regras às magias de Paladino,
+        que aparecem na lista de magias de Paladino, mais adiante na
+        descrição da classe.
+        \n<b>Espaços de Magia.</b> A tabela de Características de Paladino mostra quantos
+        espaços de magia você possui para conjurar suas magias de 1º nível ou superior. Você recupera todos
+        os espaços gastos ao concluir um Descanso Longo.
+        \n<b>Magias Preparadas de 1º Nível ou Superior.</b> Você prepara uma lista de
+        magias de 1º nível ou superior que ficam disponíveis para serem conjuradas por meio desta característica.
+        Para começar, escolha duas magias de Paladino de 1º nível. *Heroísmo* e *Golpe Incinerante*
+        são recomendações.
+        \nO número de magias em sua lista aumenta conforme você ganha
+        níveis de Paladino, conforme indicado na coluna "Magias Preparadas"
+        da tabela de Características de Paladino. Sempre que esse número aumentar, escolha magias de Paladino
+        adicionais até que a quantidade de magias em sua lista corresponda
+        ao valor indicado na tabela de Características de Paladino. As magias
+        escolhidas devem ser de um nível para o qual você possua espaços de magia. Por exemplo,
+        se você for um Paladino de 5º nível, sua lista de magias preparadas pode
+        incluir seis magias de Paladino de 1º ou 2º nível, em qualquer combinação.
+        \nSe outra característica de Paladino lhe conceder magias que você mantém
+        sempre preparadas, essas magias não contam para o limite de
+        magias que você pode preparar com esta característica; no entanto,
+        elas ainda são consideradas magias de Paladino para você.
+        \n<b>Alterando suas Magias Preparadas.</b> Sempre que concluir um
+        Descanso Longo, você pode substituir uma magia da sua lista por outra
+        magia de Paladino para a qual você possua espaços de magia.
+        \n<b>Habilidade de Conjuração.</b> Carisma é a sua habilidade
+        de conjuração para as suas magias de Paladino.
+        \n<b>Foco de Conjuração.</b> Você pode utilizar um Símbolo Sagrado como
+        Foco de Conjuração para as suas magias de Paladino.
+    </string>
+
+    <string name="demon_hunter_spellcasting_info">
+        Você aprendeu a canalizar a essência mágica da natureza
+        para conjurar magias. Consulte o capítulo 7 para as regras sobre a conjuração de magias.
+        As informações abaixo detalham como você utiliza essas regras com
+        magias de Patrulheiro, que aparecem na lista de magias de Patrulheiro
+        mais adiante na descrição da classe.
+        \n<b>Espaços de Magia.</b> A tabela de Características de Patrulheiro mostra quantos
+        espaços de magia você possui para conjurar suas magias de 1º nível ou superior. Você
+        recupera todos os espaços gastos ao concluir um Descanso Longo.
+        \n<b>Magias Preparadas de 1º Nível ou Superior.</b> Você prepara uma lista
+        de magias de 1º nível ou superior que ficam disponíveis para você conjurar
+        por meio desta característica. Para começar, escolha duas magias de Patrulheiro de 1º nível.
+        *Curar Ferimentos* (Cure Wounds) e *Ataque Aprisionador* (Ensnaring Strike) são recomendadas.
+        \nO número de magias em sua lista aumenta conforme você ganha
+        níveis de Patrulheiro, conforme indicado na coluna "Magias Preparadas"
+        da tabela de Características de Patrulheiro. Sempre que esse número aumentar, escolha
+        magias de Patrulheiro adicionais até que a quantidade de magias em sua lista
+        corresponda ao valor indicado na tabela de Características de Patrulheiro. As magias
+        escolhidas devem ser de um nível para o qual você possua espaços de magia. Por
+        exemplo, se você for um Patrulheiro de 5º nível, sua lista de magias preparadas
+        pode incluir seis magias de Patrulheiro de 1º ou 2º nível, em qualquer combinação.
+        \nSe outra característica de Patrulheiro lhe conceder magias que você mantém
+        sempre preparadas, essas magias não contam para o limite de magias
+        que você pode preparar com esta característica; no entanto, elas ainda são
+        consideradas magias de Patrulheiro para você.
+        \n<b>Alterando suas Magias Preparadas.</b> Sempre que você concluir
+        um Descanso Longo, poderá substituir uma magia da sua lista por outra
+        magia de Patrulheiro para a qual você possua espaços de magia.
+        \n<b>Habilidade de Conjuração.</b> Sabedoria é a sua habilidade de conjuração
+        para as suas magias de Patrulheiro.
+        \n<b>Foco de Conjuração.</b> Você pode utilizar um Foco Arcano (mas não um
+        Foco Druídico) como Foco de Conjuração para as suas magias de Patrulheiro.
+    </string>
+
+    <string name="druid_wow_spellcasting_info">
+        Você aprendeu a conjurar magias por meio do estudo das forças místicas da natureza.
+        Consulte o capítulo 7 para obter as regras sobre a conjuração de magias. As informações
+        a seguir detalham como aplicar essas regras às magias de druida, que constam na lista de
+        magias de druida apresentada mais adiante na descrição da classe.
+        \n<b>Truques.</b> Você conhece dois truques à sua escolha da lista de magias de druida.
+        Recomenda-se *arte druídica* (*druidcraft*) e *produzir chama* (*produce flame*).
+        \nSempre que você ganhar um nível de druida, poderá substituir um de seus truques por
+        outro à sua escolha da lista de magias de druida.
+        \nAo atingir os níveis 4 e 10 de druida, você aprende mais um truque à sua escolha
+        da lista de magias de druida, conforme indicado na coluna "Truques" da tabela de
+        aracterísticas de druida.
+        \n<b>Espaços de Magia.</b> A tabela de características de druida mostra quantos espaços
+        de magia você possui para conjurar magias de 1º nível ou superior. Você recupera todos os
+        espaços gastos ao concluir um Descanso Longo.
+        \n<b>Magias Preparadas de 1º Nível ou Superior.</b> Você prepara uma lista de magias de 1º
+        nível ou superior que estarão disponíveis para conjuração por meio desta característica.
+        Para começar, escolha quatro magias de 1º nível da lista de magias de druida.
+        Recomenda-se *amizade animal* (*animal friendship*), *curar ferimentos* (*cure wounds*),
+        *fogo das fadas* (*faerie fire*) e *onda trovejante* (*thunderwave*).
+        \nO número de magias em sua lista aumenta conforme você ganha níveis de druida,
+        conforme indicado na coluna "Magias Preparadas" da tabela de características de druida.
+        Sempre que esse número aumentar, escolha magias adicionais da lista de magias de druida
+        até que a quantidade de magias em sua lista corresponda ao valor indicado na tabela.
+        As magias escolhidas devem ser de um nível para o qual você possua espaços de magia.
+        Por exemplo, se você for um druida de 3º nível, sua lista de magias preparadas pode
+        incluir seis magias de 1º e 2º níveis, em qualquer combinação.
+        \nSe outra característica de druida lhe conceder magias que você sempre mantém preparadas,
+        essas magias não contam para o limite de magias que você pode preparar com esta
+        característica; no entanto, elas ainda são consideradas magias de druida para você.
+        \n<b>Alterando suas magias preparadas.</b> Sempre que você terminar um Descanso Longo,
+        pode alterar sua lista de magias preparadas, substituindo qualquer uma delas
+        por outras magias de druida para as quais você possua espaços de magia.
+        \n<b>Habilidade de conjuração.</b> Sabedoria é a sua habilidade de conjuração
+        para as suas magias de druida.
+        \n<b>Foco de conjuração.</b> Você pode usar um Foco Druídico como um Foco de
+        Conjuração para as suas magias de druida.
+    </string>
+
+    <string name="evoker_spellcasting_info">
+        Ao recorrer à sua magia inata, você pode conjurar magias. Consulte o capítulo 7
+        para as regras sobre a conjuração de magias. As informações abaixo detalham como
+        aplicar essas regras às magias de Feiticeiro, que aparecem na lista de magias de
+        Feiticeiro, apresentada mais adiante na descrição da classe.
+        \n<b>Truques.</b> Você conhece quatro truques de Feiticeiro à sua escolha.
+        Recomenda-se: *Luz*, *Prestidigitação*, *Toque Chocante* e *Rajada Feiticeira*.
+        Sempre que você ganhar um nível de Feiticeiro, poderá substituir um dos truques
+        obtidos por meio desta característica por outro truque de Feiticeiro à sua escolha.
+        \n\nAo atingir os níveis 4 e 10 de Feiticeiro, você aprende mais um truque de
+        Feiticeiro à sua escolha, conforme indicado na coluna "Truques" da tabela de
+        Características de Feiticeiro.
+        \n\n<b>Espaços de Magia.</b> A tabela de Características de Feiticeiro mostra
+        quantos espaços de magia você possui para conjurar magias de 1º nível ou superior.
+        Você recupera todos os espaços gastos ao concluir um Descanso Longo.
+        \n\n<b>Magias Preparadas de 1º Nível ou Superior.</b> Você prepara uma lista de
+        magias de 1º nível ou superior que estarão disponíveis para conjuração por meio
+        desta característica. Para começar, escolha duas magias de Feiticeiro de 1º nível.
+        Recomenda-se: *Mãos Flamejantes* e *Detectar Magia*.
+        \n\nO número de magias em sua lista aumenta conforme você ganha níveis de Feiticeiro,
+        conforme indicado na coluna "Magias Preparadas" da tabela de Características
+        de Feiticeiro. Sempre que esse número aumentar, escolha magias de Feiticeiro
+        adicionais até que a quantidade de magias em sua lista corresponda ao valor
+        indicado na tabela de Características de Feiticeiro. As magias escolhidas devem
+        ser de um nível para o qual você possua espaços de magia. Por exemplo, se você
+        for um Feiticeiro de 3º nível, sua lista de magias preparadas pode incluir seis
+        magias de Feiticeiro de 1º ou 2º nível, em qualquer combinação.
+        \nSe outra característica de Feiticeiro lhe conceder magias que você mantém
+        sempre preparadas, essas magias não contam para o limite de magias que você pode
+        preparar por meio desta característica; no entanto, elas ainda são consideradas
+        magias de Feiticeiro para você.
+        \n<b>Alterando suas magias preparadas.</b> Sempre que você ganhar um nível de Feiticeiro,
+        você pode substituir uma magia da sua lista por outra magia de Feiticeiro para a qual
+        você possua espaços de magia.
+        \n<b>Habilidade de conjuração.</b> Carisma é a sua habilidade de conjuração
+        para as suas magias de Feiticeiro.
+        \n<b>Foco de conjuração.</b> Você pode usar um Foco Arcano como um Foco de Conjuração
+        para as suas magias de Feiticeiro.
+    </string>
+
+    <string name="hunter_spellcasting_info">
+        Você aprendeu a canalizar a essência mágica da natureza para conjurar magias.
+        Consulte o capítulo 7 para as regras sobre a conjuração de magias. As informações
+        abaixo detalham como aplicar essas regras às magias de Patrulheiro, que aparecem
+        na lista de magias de Patrulheiro, apresentada mais adiante na descrição da classe.
+        \n<b>Espaços de Magia.</b> A tabela "Características de Patrulheiro" indica quantos
+        espaços de magia você possui para conjurar suas magias de 1º nível ou superior. Você
+        recupera todos os espaços gastos ao concluir um Descanso Longo.
+        \n<b>Magias Preparadas de 1º Nível ou Superior.</b> Você prepara uma lista de magias
+        de 1º nível ou superior que ficam disponíveis para serem conjuradas por meio desta
+        característica. Para começar, escolha duas magias de Patrulheiro de 1º nível.
+        *Curar Ferimentos* e *Ataque Aprisionador* são recomendações.
+        \nO número de magias em sua lista aumenta conforme você ganha níveis como Patrulheiro,
+        conforme indicado na coluna "Magias Preparadas" da tabela "Características de
+        Patrulheiro". Sempre que esse número aumentar, escolha magias de Patrulheiro adicionais
+        até que a quantidade de magias em sua lista corresponda ao valor indicado na tabela.
+        As magias escolhidas devem ser de um nível para o qual você possua espaços de magia.
+        Por exemplo, se você for um Patrulheiro de 5º nível, sua lista de magias preparadas
+        pode incluir seis magias de Patrulheiro de 1º ou 2º nível, em qualquer combinação.
+        \nSe outra característica de Patrulheiro lhe conceder magias que você mantém sempre
+        preparadas, essas magias não contam para o limite de magias que você pode preparar
+        por meio desta característica; no entanto, elas ainda são consideradas magias de
+        Patrulheiro para você.
+        \n<b>Alterando suas Magias Preparadas.</b> Ao concluir um Descanso Longo, você pode
+        substituir uma magia da sua lista por outra magia de Patrulheiro, desde que possua
+        espaços de magia para o nível correspondente.
+        \n<b>Habilidade de Conjuração.</b> Sabedoria é a sua habilidade de conjuração
+        para as magias de Patrulheiro.
+        \n<b>Foco de Conjuração.</b> Você pode utilizar um Foco Druídico como foco de
+        conjuração para suas magias de Patrulheiro.
+    </string>
+
+    <string name="mage_spellcasting_info">
+        Como um estudante de magia arcana, você aprendeu a conjurar magias. Consulte o
+        capítulo 7 para as regras sobre a conjuração de magias. As informações abaixo
+        detalham como você utiliza essas regras com magias de Mago, que aparecem na
+        lista de magias de Mago, apresentada mais adiante na descrição da classe.
+        \n<b>Truques.</b> Você conhece três truques de Mago à sua escolha. *Luz*,
+        *Mãos Mágicas* e *Raio de Gelo* são recomendados. Sempre que você terminar um
+        Descanso Longo, poderá substituir um dos seus truques obtidos através desta
+        característica por outro truque de Mago à sua escolha.
+        \nAo atingir os níveis 4 e 10 como Mago, você aprende outro truque de Mago à
+        sua escolha, conforme indicado na coluna "Truques" da tabela de Características de Mago.
+        \n<b>Grimório.</b> Seu aprendizado como mago culminou na criação de um livro único:
+        seu grimório. É um objeto de tamanho Mínimo que pesa 3 libras (aprox. 1,4 kg), contém
+        100 páginas e só pode ser lido por você ou por alguém que conjure a magia *Identificar*.
+        Você define a aparência e os materiais do livro — por exemplo, um volume com bordas
+        douradas ou um conjunto de folhas de pergaminho amarradas com um cordão.
+        \nO livro contém as magias de 1º nível ou superior que você conhece. Ele começa com
+        seis magias de Mago de 1º nível à sua escolha. *Detectar Magia*, *Queda Suave*,
+        *Armadura Arcana*, *Mísseis Mágicos*, *Sono* e *Onda Trovejante* são recomendadas.
+        \nSempre que você ganhar um nível como Mago (acima do 1º), adicione duas magias
+        de Mago à sua escolha ao seu grimório. Cada uma dessas magias deve ser de um nível
+        para o qual você possua espaços de magia, conforme indicado na tabela de
+        Características de Mago. Essas magias são o resultado de pesquisas arcanas que
+        você realiza regularmente.
+        \n<b>Espaços de Magia.</b> A tabela de Características de Mago mostra quantos
+        espaços de magia você possui para conjurar suas magias de 1º nível ou superior.
+        Você recupera todos os espaços gastos ao concluir um Descanso Longo.
+        \n<b>Magias Preparadas de Nível 1 ou Superior.</b> Você prepara a lista de magias
+        de nível 1 ou superior que estão disponíveis para serem conjuradas por meio desta
+        característica. Para isso, escolha quatro magias do seu grimório. As magias
+        escolhidas devem ser de um nível para o qual você possua espaços de magia.
+        \nO número de magias em sua lista aumenta conforme você ganha níveis de Mago,
+        conforme indicado na coluna "Magias Preparadas" da tabela de Características de Mago.
+        Sempre que esse número aumentar, escolha magias de Mago adicionais até que a quantidade
+        de magias em sua lista corresponda ao valor indicado na tabela. As magias escolhidas
+        devem ser de um nível para o qual você possua espaços de magia.
+        Por exemplo, se você for um Mago de nível 3, sua lista de magias preparadas pode
+        incluir seis magias de nível 1 e 2, em qualquer combinação, escolhidas a partir
+        do seu grimório.
+        \nSe outra característica de Mago lhe conceder magias que você mantém sempre
+        preparadas, essas magias não contam para o limite de magias que você pode preparar
+        com esta característica; no entanto, elas ainda são consideradas magias de Mago para você.
+        \n<b>Alterando suas Magias Preparadas.</b> Sempre que você concluir um Descanso Longo,
+        poderá alterar sua lista de magias preparadas, substituindo qualquer uma delas por
+        outras magias presentes em seu grimório.
+        \n<b>Habilidade de Conjuração.</b> Inteligência é a sua habilidade de conjuração
+        para as suas magias de Mago.
+        \n<b>Foco de Conjuração.</b> Você pode utilizar um Foco Arcano ou o seu grimório
+        como Foco de Conjuração para as suas magias de Mago.
+        \n\n<b>AMPLIANDO E SUBSTITUINDO UM LIVRO DE MAGIAS</b>
+        \nAs magias que você adiciona ao seu livro de magias conforme ganha níveis refletem sua
+        pesquisa mágica contínua, mas você pode encontrar outras magias durante suas aventuras
+        que podem ser adicionadas ao livro. Você pode, por exemplo, descobrir uma magia de Mago em um Pergaminho de Magia
+        e, então, copiá-la para o seu livro de magias.
+        \n<b>Copiando uma Magia para o Livro.</b> Ao encontrar uma magia de Mago de 1º nível ou superior,
+        você pode copiá-la para o seu livro de magias, desde que ela seja de um nível que você possa preparar
+        e que você tenha tempo para realizar a cópia. Para cada nível da magia, a transcrição
+        leva 2 horas e custa 50 PO. Depois disso, você pode preparar a magia da mesma forma
+        que as outras magias presentes no seu livro.
+        \n<b>Copiando o Livro.</b> Você pode copiar uma magia do seu livro de magias para
+        outro livro. Esse processo é semelhante a copiar uma nova magia para o seu livro, porém
+        mais rápido, já que você já sabe como conjurar a magia. Você precisa gastar
+        apenas 1 hora e 10 PO para cada nível da magia copiada.
+        \nSe você perder seu livro de magias, pode utilizar o mesmo procedimento para
+        transcrever as magias de Mago que você tem preparadas para um novo livro.
+        Para preencher o restante do novo livro, será necessário encontrar novas magias.
+        Por esse motivo, muitos magos mantêm um livro de magias de reserva.
+    </string>
+
+    <string name="paladin_wow_spellcasting_info">
+        Você aprendeu a conjurar magias por meio de oração e meditação. Consulte o capítulo 7 para
+        as regras sobre a conjuração de magias. As informações abaixo detalham como utilizar essas
+        regras com as magias de paladino, que aparecem na lista de magias de paladino,
+        mais adiante na descrição da classe.
+        \n<b>Espaços de Magia.</b> A tabela "Características de Paladino" mostra quantos espaços de magia
+        você possui para conjurar suas magias de 1º nível ou superior. Você recupera todos os espaços gastos
+        ao concluir um Descanso Longo.
+        \n<b>Magias Preparadas de 1º Nível ou Superior.</b> Você prepara uma lista de magias de 1º nível ou superior
+        que estão disponíveis para serem conjuradas por meio desta característica. Para começar, escolha duas
+        magias de paladino de 1º nível. *Heroísmo* (*Heroism*) e *Golpe Incinerante* (*Searing Smite*) são recomendadas.
+        \nO número de magias em sua lista aumenta conforme você ganha níveis de paladino,
+        conforme indicado na coluna "Magias Preparadas" da tabela "Características de Paladino". Sempre
+        que esse número aumentar, escolha magias de paladino adicionais até que a quantidade de
+        magias em sua lista corresponda ao valor indicado na tabela "Características de Paladino". As magias
+        escolhidas devem ser de um nível para o qual você possua espaços de magia. Por exemplo, se você for um
+        paladino de 5º nível, sua lista de magias preparadas pode incluir seis magias de paladino de
+        1º ou 2º nível, em qualquer combinação.
+        \nSe outra característica de paladino lhe conceder magias que você sempre mantém preparadas,
+        essas magias não contam para o limite de magias que você pode preparar por meio desta
+        característica; no entanto, elas ainda são consideradas magias de paladino para você.
+        \n<b>Alterando suas Magias Preparadas.</b> Sempre que você concluir um Descanso Longo,
+        poderá substituir uma magia de sua lista por outra magia de paladino para a qual
+        você possua espaços de magia.
+        \n<b>Habilidade de Conjuração.</b> Carisma é a sua habilidade de conjuração para as suas magias de paladino.
+        \n<b>Foco de Conjuração.</b> Você pode utilizar um Símbolo Sagrado como foco de conjuração
+        para as suas magias de paladino.
+    </string>
+
+    <string name="priest_spellcasting_info">
+        Você aprendeu a conjurar magias por meio de oração e meditação. Consulte o capítulo 7 para
+        as regras sobre a conjuração de magias. As informações abaixo detalham como você utiliza essas regras
+        com magias de Clérigo, que aparecem na lista de magias de Clérigo, mais adiante na
+        descrição da classe.
+        \n<b>Truques.</b> Você conhece três truques à sua escolha da lista de magias
+        de Clérigo. *Orientação*, *Chama Sagrada* e *Taumaturgia* são recomendados.
+        \nSempre que você ganhar um nível de Clérigo, poderá substituir um de seus truques por
+        outro truque à sua escolha da lista de magias de Clérigo.
+        \nAo atingir os níveis 4 e 10 de Clérigo, você aprende outro truque à sua escolha
+        da lista de magias de Clérigo, conforme indicado na coluna "Truques" da tabela de Características de Clérigo.
+        \n<b>Espaços de Magia.</b> A tabela de Características de Clérigo mostra quantos espaços de magia você possui para
+        conjurar suas magias de 1º nível ou superior. Você recupera todos os espaços gastos ao concluir um Descanso Longo.
+        \n<b>Magias Preparadas de 1º Nível ou Superior.</b> Você prepara a lista de magias de 1º nível ou superior
+        que estão disponíveis para você conjurar por meio desta característica. Para começar, escolha quatro magias de 1º nível
+        da lista de magias de Clérigo. *Bênção*, *Curar Ferimentos*, *Raio Orientador* e *Escudo da Fé*
+        são recomendadas.
+        \nO número de magias em sua lista aumenta conforme você ganha níveis de Clérigo,
+        conforme indicado na coluna "Magias Preparadas" da tabela de Características de Clérigo.
+        Sempre que esse número aumentar, escolha magias adicionais da lista de magias de Clérigo
+        até que o total de magias em sua lista corresponda ao valor indicado na tabela. As magias
+        escolhidas devem ser de um nível para o qual você possua espaços de magia. Por exemplo,
+        se você for um Clérigo de 3º nível, sua lista de magias preparadas pode incluir seis
+        magias de 1º e 2º níveis, em qualquer combinação.
+        \nSe outra característica de Clérigo lhe conceder magias que você sempre mantém
+        preparadas, essas magias não contam para o limite de magias que você pode preparar
+        por meio desta característica; no entanto, elas ainda são consideradas magias de Clérigo para você.
+        \n<b>Alterando suas Magias Preparadas.</b> Sempre que você concluir um Descanso Longo,
+        poderá alterar sua lista de magias preparadas, substituindo qualquer uma das magias
+        presentes por outras magias de Clérigo para as quais você possua espaços de magia.
+        \n<b>Habilidade de Conjuração.</b> Sabedoria é a sua habilidade de conjuração para
+        as suas magias de Clérigo.
+        \n<b>Foco de Conjuração.</b> Você pode utilizar um Símbolo Sagrado como foco de
+        conjuração para as suas magias de Clérigo.
+    </string>
+
+    <string name="warlock_wow_spellcasting_info">
+        <b>INVOCAÇÕES MÍSTICAS</b>
+        \nVocê descobriu Invocações Místicas — fragmentos de conhecimento proibido que
+        conferem a você uma habilidade mágica permanente ou outros tipos de aprendizado. Você adquire uma invocação
+        à sua escolha, como o Pacto do Tomo. As invocações estão descritas na
+        seção "Opções de Invocações Místicas", mais adiante na descrição desta classe.
+        \n<b>Pré-requisitos.</b> Se uma invocação possuir um pré-requisito, você deve atendê-lo
+        para aprendê-la. Por exemplo, se uma invocação exigir que você seja um Bruxo de nível 5 ou superior,
+        você poderá escolhê-la assim que atingir o nível 5 de Bruxo.
+        \n<b>Substituindo e Adquirindo Invocações.</b> Sempre que você ganhar um nível de Bruxo,
+        poderá substituir uma de suas invocações por outra para a qual você atenda aos pré-requisitos. Você não pode
+        substituir uma invocação caso ela seja um pré-requisito para outra invocação que você possua.
+        \nAo atingir determinados níveis de Bruxo, você ganha mais invocações à sua escolha,
+        conforme indicado na coluna "Invocações" da tabela de Características de Bruxo.
+        \nVocê não pode escolher a mesma invocação mais de uma vez, a menos que a descrição dela
+        indique o contrário.
+        \n\n<b>MAGIA DE PACTO</b>
+        \nPor meio de uma cerimônia oculta, você firmou um pacto com uma entidade misteriosa para
+        obter poderes mágicos. A entidade é uma voz nas sombras — sua identidade é incerta —, mas
+        o benefício que ela lhe concede é concreto: a capacidade de conjurar magias.
+        Consulte o capítulo 7 para as regras sobre a conjuração de magias. As informações
+        abaixo detalham como aplicar essas regras às magias de Bruxo, que aparecem na lista
+        de magias de Bruxo mais adiante na descrição da classe.
+        \n<b>Truques.</b> Você conhece dois truques de Bruxo à sua escolha.
+        *Rajada Mística* (*Eldritch Blast*) e *Prestidigitação* (*Prestidigitation*)
+        são recomendados. Sempre que você ganhar um nível como Bruxo, poderá substituir
+        um dos truques obtidos por meio desta característica por outro truque de Bruxo à sua escolha.
+        \nAo atingir os níveis 4 e 10 como Bruxo, você aprende mais um truque de Bruxo à sua escolha,
+        conforme indicado na coluna "Truques" da tabela "Características de Bruxo".
+        \n<b>Espaços de Magia.</b> A tabela "Características de Bruxo" indica quantos espaços
+        de magia você possui para conjurar suas magias de Bruxo de 1º a 5º nível. A tabela
+        também mostra o nível desses espaços — todos eles são de um mesmo nível. Você recupera
+        todos os espaços de magia de "Magia de Pacto" gastos ao concluir um Descanso Curto
+        ou um Descanso Longo.
+        \nPor exemplo, ao atingir o nível 5 como Bruxo, você passa a ter dois espaços de
+        magia de 3º nível. Para conjurar a magia de 1º nível *Raio de Bruxa* (*Witch Bolt*),
+        você deve gastar um desses espaços; a magia será, portanto, conjurada como uma magia de 3º nível.
+        \n<b>Magias Preparadas de 1º Nível ou Superior.</b> Você prepara uma lista de magias
+        de 1º nível ou superior que estarão disponíveis para serem conjuradas por meio
+        desta característica. Para começar, escolha duas magias de Bruxo de 1º nível.
+        *Encantar Pessoa* (*Charm Person*) e *Maldição* (*Hex*) são recomendadas.
+        \nO número de magias em sua lista aumenta conforme você ganha níveis de Bruxo,
+        conforme indicado na coluna "Magias Preparadas" da tabela de Características de Bruxo.
+        Sempre que esse número aumentar, escolha magias de Bruxo adicionais até que a
+        quantidade de magias em sua lista corresponda ao valor indicado na tabela. As magias
+        escolhidas devem ser de um nível não superior ao indicado na coluna "Nível de Espaço"
+        da tabela para o seu nível atual. Ao atingir o nível 6, por exemplo, você aprende
+        uma nova magia de Bruxo, que pode ser de nível 1 a 3.
+        \nSe outra característica de Bruxo lhe conceder magias que você mantém sempre preparadas,
+        essas magias não contam para o limite de magias que você pode preparar por meio desta
+        característica; no entanto, elas ainda são consideradas magias de Bruxo para você.
+        \n<b>Alterando suas Magias Preparadas.</b> Sempre que você ganhar um nível de Bruxo,
+        poderá substituir uma magia da sua lista por outra magia de Bruxo de um nível permitido.
+        \n<b>Habilidade de Conjuração.</b> Carisma é a habilidade de conjuração para suas magias de Bruxo.
+        \n<b>Foco de Conjuração.</b> Você pode utilizar um Foco Arcano como Foco de Conjuração
+        para suas magias de Bruxo.
+    </string>
+
 </resources>

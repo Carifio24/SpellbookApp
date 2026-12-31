@@ -1,6 +1,7 @@
 package dnd.jon.spellbook;
 
 import android.annotation.SuppressLint;
+import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.text.InputFilter;
 import android.util.Log;
@@ -18,6 +19,8 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.databinding.DataBindingUtil;
 import androidx.fragment.app.FragmentActivity;
+import androidx.lifecycle.Observer;
+import androidx.preference.PreferenceManager;
 import androidx.viewbinding.ViewBinding;
 
 import org.apache.commons.lang3.ArrayUtils;
@@ -154,6 +157,17 @@ public class SortFilterFragment extends SpellbookFragment<SortFilterLayoutBindin
             if (viewModel.getSourceFilterRefreshNeeded()) {
                 this.refreshSourceFilters();
                 viewModel.setSourceFilterRefreshNeeded(false);
+            }
+        });
+        viewModel.useWoWClasses().observe(getViewLifecycleOwner(), new Observer<Boolean>() {
+            boolean notFirst = false;
+            @Override
+            public void onChanged(Boolean _use) {
+               if (notFirst) {
+                   SortFilterFragment.this.refreshClassFilters();
+               } else {
+                   notFirst = true;
+               }
             }
         });
     }
@@ -421,7 +435,7 @@ public class SortFilterFragment extends SpellbookFragment<SortFilterLayoutBindin
 //        final SortFilterHeaderView headerView = rangeNeeded ? blockRangeBinding.filterHeader : blockBinding.filterHeader;
 //        final View contentView = rangeNeeded ? blockRangeBinding.filterRangeBlockContent : blockBinding.filterBlockContent;
 
-        final boolean haveFeatured = featuredItems != null;
+        final boolean haveFeatured = featuredItems != null && featuredItems.length > 0;
         final Sextet<GridLayout,SortFilterHeaderView,View,Button,Button,Button> filterViews = getFilterViews(filterBinding);
         final GridLayout gridLayout = filterViews.getValue0();
         final SortFilterHeaderView headerView = filterViews.getValue1();
@@ -429,6 +443,9 @@ public class SortFilterFragment extends SpellbookFragment<SortFilterLayoutBindin
         final Button selectAllButton = filterViews.getValue3();
         final Button unselectAllButton = filterViews.getValue4();
         final Button showMoreButton = filterViews.getValue5();
+        if (!haveFeatured && showMoreButton != null) {
+            showMoreButton.setVisibility(View.GONE);
+        }
         headerView.setTitle(title);
         headerView.setInfoTitle(infoTitle);
         headerView.setInfoDescription(infoDescription);
@@ -624,24 +641,42 @@ public class SortFilterFragment extends SpellbookFragment<SortFilterLayoutBindin
         populateSourceFilters();
     }
 
+    private void populateClassFilters() {
+        final SharedPreferences preferences = PreferenceManager.getDefaultSharedPreferences(requireActivity());
+        final boolean showWowClasses = preferences.getBoolean(getString(R.string.show_wow_classes_key), true);
+        final List<ItemFilterViewBinding> classBindings = showWowClasses ?
+                populateFilters(CasterClass.class, LocalizationUtils.supportedClasses(), LocalizationUtils.supportedCoreClasses()) :
+                populateFilters(CasterClass.class, LocalizationUtils.supportedCoreClasses());
+        classToBindingsMap.put(CasterClass.class, classBindings);
+    }
+
+    private void refreshClassFilters() {
+        clearFilters(CasterClass.class);
+        populateClassFilters();
+    }
+
     private void populateFilterBindings() {
         populateSourceFilters();
-        classToBindingsMap.put(CasterClass.class, populateFilters(CasterClass.class, LocalizationUtils.supportedClasses()));
+        populateClassFilters();
         classToBindingsMap.put(School.class, populateFilters(School.class));
         classToBindingsMap.put(CastingTime.CastingTimeType.class, populateFilters(CastingTime.CastingTimeType.class));
         classToBindingsMap.put(Duration.DurationType.class, populateFilters(Duration.DurationType.class));
         classToBindingsMap.put(Range.RangeType.class, populateFilters(Range.RangeType.class));
     }
 
+    void refreshFilters() {
+        classToBindingsMap.forEach((key, _value) -> {
+            clearFilters(key);
+        });
+        populateFilterBindings();
+    }
+
     private Sextet<GridLayout,SortFilterHeaderView,View,Button,Button,Button> getFilterViews(ViewBinding binding) {
-        if (binding instanceof FilterBlockLayoutBinding) {
-            final FilterBlockLayoutBinding filterBinding = (FilterBlockLayoutBinding) binding;
+        if (binding instanceof FilterBlockLayoutBinding filterBinding) {
             return new Sextet<>(filterBinding.filterGrid.filterGridLayout, filterBinding.filterHeader, filterBinding.filterBlockContent, filterBinding.selectAllButton, filterBinding.unselectAllButton, null);
-        } else if (binding instanceof FilterBlockRangeLayoutBinding) {
-            final FilterBlockRangeLayoutBinding filterBinding = (FilterBlockRangeLayoutBinding) binding;
+        } else if (binding instanceof FilterBlockRangeLayoutBinding filterBinding) {
             return new Sextet<>(filterBinding.filterGrid.filterGridLayout, filterBinding.filterHeader, filterBinding.filterRangeBlockContent, filterBinding.selectAllButton, filterBinding.unselectAllButton, null);
-        } else if (binding instanceof FilterBlockFeaturedLayoutBinding) {
-            final FilterBlockFeaturedLayoutBinding filterBinding = (FilterBlockFeaturedLayoutBinding) binding;
+        } else if (binding instanceof FilterBlockFeaturedLayoutBinding filterBinding) {
             return new Sextet<>(filterBinding.filterGrid.filterGridLayout, filterBinding.featuredFilterHeader, filterBinding.featuredBlockContent, filterBinding.featuredSelectAllButton, filterBinding.featuredUnselectAllButton, filterBinding.showMoreButton);
         }
         return new Sextet<>(null, null, null, null, null, null); // We shouldn't get here

@@ -372,6 +372,17 @@
     <string name="warlock">Bruxo</string>
     <string name="wizard">Mago</string>
 
+    <!-- WoW classes -->
+    <string name="death_knight">Cavaleiro da Morte</string>
+    <string name="demon_hunter">Caçador de Demônios</string>
+    <string name="druid_wow">Druida (WoW)</string>
+    <string name="evoker">Evocador</string>
+    <string name="hunter">Caçador</string>
+    <string name="mage">Mago (WoW)</string>
+    <string name="paladin_wow">Paladino (WoW)</string>
+    <string name="priest">Sacerdote</string>
+    <string name="warlock_wow">Bruxo (WoW)</string>
+
     <!-- Type names -->
     <string name="special">Especial</string>
 
@@ -426,6 +437,7 @@
     <string name="frhof_name">Reinos Esquecidos: Heróis de Faerûn</string>
     <string name="efa_name">Eberron: A Forja do Artífice</string>
     <string name="au_name">Arcana Desencadeada</string>
+    <string name="wow_name">World of Warcraft</string>
 
     <!-- Sourcebook codes -->
     <string name="phb_code">LDJ14</string>
@@ -447,6 +459,7 @@
     <string name="frhof_code">REHF</string>
     <string name="efa_code">EFA</string>
     <string name="au_code">AD</string>
+    <string name="wow_code">WOW</string>
 
     <!-- Sort field names (that weren't already used elsewhere) -->
     <string name="name">Nome</string>
@@ -605,6 +618,8 @@
     <string name="export_all_title">Exportar todo o Conteúdo</string>
     <string name="import_content_title">Importar Conteúdo</string>
     <string name="theme">Tema</string>
+    <string name="content_preferences">Preferências de conteúdo</string>
+    <string name="show_wow_classes_title">Mostrar classes do WoW</string>
 
     <!-- Locations -->
     <string name="spell_lists_location">Localização das listas de feitiços</string>

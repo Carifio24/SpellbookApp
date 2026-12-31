@@ -41,6 +41,7 @@ public class Source implements NameDisplayable {
     static final Source HEROES_OF_FAERUN = new Source(R.string.frhof_name, R.string.frhof_code, "Forgotten Realms: Heroes of Faerûn", "FRHF", false);
     static final Source EBERRON_FORGE_ARTIFICER = new Source(R.string.efa_name, R.string.efa_code, "Eberron: Forge of the Artificer", "EFA", false);
     static final Source ARCANA_UNLEASHED = new Source(R.string.au_name, R.string.au_code, "Arcana Unleashed", "AU", false);
+    static final Source WORLD_OF_WARCRAFT = new Source(R.string.wow_name, R.string.wow_code, "World of Warcraft", "WOW", false);
 
     // Constructor
     private Source(int value, int displayNameID, int codeID, String internalName, String internalCode, boolean core, boolean created) {

@@ -7,7 +7,6 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.annotation.Config;
-import org.robolectric.internal.ResourcesMode;
 
 import com.google.common.truth.Truth;
 
@@ -15,7 +14,6 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.Collections;
-import java.util.List;
 import java.util.UUID;
 
 @RunWith(RobolectricTestRunner.class)
@@ -132,9 +130,10 @@ public class CharacterProfileTest {
             Truth.assertThat(sortFilterStatus.getVisibleSchools(true)).containsExactlyElementsIn(shouldBeVisibleSchools);
             Truth.assertThat(sortFilterStatus.getVisibleSchools(false)).isEmpty();
 
-            final Collection<CasterClass> shouldBeVisibleClasses = Arrays.asList(CasterClass.values());
+            final Collection<CasterClass> shouldBeVisibleClasses = Arrays.asList(CasterClass.coreClasses());
+            final Collection<CasterClass> shouldBeHiddenClasses = SpellbookUtils.complement(shouldBeVisibleClasses, CasterClass.values());
             Truth.assertThat(sortFilterStatus.getVisibleClasses(true)).containsExactlyElementsIn(shouldBeVisibleClasses);
-            Truth.assertThat(sortFilterStatus.getVisibleClasses(false)).isEmpty();
+            Truth.assertThat(sortFilterStatus.getVisibleClasses(false)).containsExactlyElementsIn(shouldBeHiddenClasses);
 
 
             Truth.assertThat(sortFilterStatus.getMinUnit(CastingTime.CastingTimeType.class)).isEqualTo(TimeUnit.SECOND);
@@ -248,9 +247,10 @@ public class CharacterProfileTest {
             Truth.assertThat(sortFilterStatus.getVisibleSchools(true)).containsExactlyElementsIn(shouldBeVisibleSchools);
             Truth.assertThat(sortFilterStatus.getVisibleSchools(false)).isEmpty();
 
-            final Collection<CasterClass> shouldBeVisibleClasses = Arrays.asList(CasterClass.values());
+            final Collection<CasterClass> shouldBeVisibleClasses = Arrays.asList(CasterClass.coreClasses());
+            final Collection<CasterClass> shouldBeHiddenClasses = SpellbookUtils.complement(shouldBeVisibleClasses, CasterClass.values());
             Truth.assertThat(sortFilterStatus.getVisibleClasses(true)).containsExactlyElementsIn(shouldBeVisibleClasses);
-            Truth.assertThat(sortFilterStatus.getVisibleClasses(false)).isEmpty();
+            Truth.assertThat(sortFilterStatus.getVisibleClasses(false)).containsExactlyElementsIn(shouldBeHiddenClasses);
 
 
             Truth.assertThat(sortFilterStatus.getMinUnit(CastingTime.CastingTimeType.class)).isEqualTo(TimeUnit.SECOND);
@@ -362,9 +362,10 @@ public class CharacterProfileTest {
             Truth.assertThat(sortFilterStatus.getVisibleSchools(true)).containsExactlyElementsIn(shouldBeVisibleSchools);
             Truth.assertThat(sortFilterStatus.getVisibleSchools(false)).isEmpty();
 
-            final Collection<CasterClass> shouldBeVisibleClasses = Arrays.asList(CasterClass.values());
+            final Collection<CasterClass> shouldBeVisibleClasses = Arrays.asList(CasterClass.coreClasses());
+            final Collection<CasterClass> shouldBeHiddenClasses = SpellbookUtils.complement(shouldBeVisibleClasses, CasterClass.values());
             Truth.assertThat(sortFilterStatus.getVisibleClasses(true)).containsExactlyElementsIn(shouldBeVisibleClasses);
-            Truth.assertThat(sortFilterStatus.getVisibleClasses(false)).isEmpty();
+            Truth.assertThat(sortFilterStatus.getVisibleClasses(false)).containsExactlyElementsIn(shouldBeHiddenClasses);
 
             Truth.assertThat(sortFilterStatus.getMinUnit(CastingTime.CastingTimeType.class)).isEqualTo(TimeUnit.SECOND);
             Truth.assertThat(sortFilterStatus.getMinValue(CastingTime.CastingTimeType.class)).isEqualTo(0);
@@ -1462,10 +1463,14 @@ public class CharacterProfileTest {
            final Collection<Source> shouldBeHiddenSources = SpellbookUtils.complement(shouldBeVisibleSources, Source.values());
            Truth.assertThat(sortFilterStatus.getVisibleSources(true)).containsExactlyElementsIn(shouldBeVisibleSources);
            Truth.assertThat(sortFilterStatus.getVisibleSources(false)).containsExactlyElementsIn(shouldBeHiddenSources);
+
            Truth.assertThat(sortFilterStatus.getVisibleSchools(true)).containsExactlyElementsIn(School.values());
            Truth.assertThat(sortFilterStatus.getVisibleSchools(false)).isEmpty();
-           Truth.assertThat(sortFilterStatus.getVisibleClasses(true)).containsExactlyElementsIn(CasterClass.values());
-           Truth.assertThat(sortFilterStatus.getVisibleClasses(false)).isEmpty();
+
+           final Collection<CasterClass> shouldBeVisibleClasses = Arrays.asList(CasterClass.coreClasses());
+           final Collection<CasterClass> shouldBeHiddenClasses = SpellbookUtils.complement(shouldBeVisibleClasses, CasterClass.values());
+           Truth.assertThat(sortFilterStatus.getVisibleClasses(true)).containsExactlyElementsIn(shouldBeVisibleClasses);
+           Truth.assertThat(sortFilterStatus.getVisibleClasses(false)).containsExactlyElementsIn(shouldBeHiddenClasses);
 
            Truth.assertThat(sortFilterStatus.getMinUnit(CastingTime.CastingTimeType.class)).isEqualTo(TimeUnit.SECOND);
            Truth.assertThat(sortFilterStatus.getMinValue(CastingTime.CastingTimeType.class)).isEqualTo(0);

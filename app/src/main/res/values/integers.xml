@@ -15,7 +15,7 @@
 
     <!-- Column count for the filtering GridLayouts -->
     <integer name="sourcebook_filter_columns">1</integer>
-    <integer name="caster_filter_columns">3</integer>
+    <integer name="caster_filter_columns">2</integer>
     <integer name="school_filter_columns">2</integer>
     <integer name="casting_time_type_filter_columns">2</integer>
     <integer name="duration_type_filter_columns">2</integer>

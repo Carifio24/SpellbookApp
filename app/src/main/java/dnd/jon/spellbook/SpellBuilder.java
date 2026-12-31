@@ -16,11 +16,9 @@ class SpellBuilder {
     SpellBuilder(Context context, Locale locale) {
         this.context = context;
         this.collator = Collator.getInstance(locale);
-        this.classComparator = (CasterClass cc1, CasterClass cc2) -> collator.compare(DisplayUtils.getDisplayName(this.context, cc1), DisplayUtils.getDisplayName(this.context, cc2));
-        this.subclassComparator = (Subclass sc1, Subclass sc2) -> collator.compare(sc1.getDisplayName(), sc2.getDisplayName());
-        this.classes = new TreeSet<>(classComparator);
-        this.subclasses = new TreeSet<>(subclassComparator);
-        this.tashasExpandedClasses = new TreeSet<>(classComparator);
+        this.classes = new TreeSet<>(this::classCompare);
+        this.subclasses = new TreeSet<>(this::subclassCompare);
+        this.tashasExpandedClasses = new TreeSet<>(this::classCompare);
         this.locations = new HashMap<>();
         this.reset();
     }
@@ -30,8 +28,13 @@ class SpellBuilder {
         this(context, context.getResources().getConfiguration().getLocales().get(0));
     }
 
-    private final Comparator<CasterClass> classComparator;
-    private final Comparator<Subclass> subclassComparator;
+    private int classCompare(CasterClass cc1, CasterClass cc2) {
+        return collator.compare(DisplayUtils.getDisplayName(this.context, cc1), DisplayUtils.getDisplayName(this.context, cc2));
+    }
+
+    private int subclassCompare(Subclass sc1, Subclass sc2) {
+        return collator.compare(sc1.getDisplayName(), sc2.getDisplayName());
+    }
 
     // Member values
     private final Context context;
@@ -103,9 +106,9 @@ class SpellBuilder {
         castingTime = new CastingTime();
         level = 0;
         school = School.ABJURATION;
-        classes = new TreeSet<>(classComparator);
-        subclasses = new TreeSet<>(subclassComparator);
-        tashasExpandedClasses = new TreeSet<>(classComparator);
+        classes = new TreeSet<>(this::classCompare);
+        subclasses = new TreeSet<>(this::subclassCompare);
+        tashasExpandedClasses = new TreeSet<>(this::classCompare);
         locations = new HashMap<>();
         ruleset = Ruleset.RULES_2014;
     }

@@ -54,6 +54,28 @@ CASTING_TIMES = {
 
 PRETRANSLATE = CLASSES.union(SCHOOLS).union(CASTING_TIMES)
 
+# We need these to match exactly
+PRETRANSLATED = {
+    "Artificer": "Artífice",
+    "Bard": "Bardo",
+    "Cleric": "Clérigo",
+    "Druid": "Druida",
+    "Paladin": "Paladino",
+    "Ranger": "Patrulheiro",
+    "Sorcerer": "Feiticeiro",
+    "Warlock": "Bruxo",
+    "Wizard": "Mago",
+    "Death Knight": "Cavaliero de Morte",
+    "Demon Hunter": "Caçador de Demônios",
+    "Druid (WoW)": "Druida (WoW)",
+    "Evoker": "Conjurante",
+    "Hunter": "Caçador",
+    "Mage": "Mago (WoW)",
+    "Paladin (WoW)": "Paladino (WoW)",
+    "Priest": "Sacerdote",
+    "Warlock (WoW)": "Bruxo (WoW)",
+}
+
 
 # Strings are the only things we want to translate
 # For our simple use case we can assume that everything 
@@ -103,7 +125,7 @@ def translate_file(filepath: str, language: str):
     # over and over again. So we only translate them once and then reuse the
     # translations throughout
     pretranslated = {
-        item: translate_item(item, language, translator, {})
+        item: translate_item(item, language, translator, PRETRANSLATED) 
         for item in PRETRANSLATE
     }
     translated_spells = [translate_spell(spell, language, translator, pretranslated) for spell in spells]
